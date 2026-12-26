@@ -1,0 +1,76 @@
+{
+	"__schema" : "4.1",
+	"__type" : "page",
+	"children" : {
+		"__type" : "snippets",
+		"items" : [
+			{
+				"__type" : "textSnippet",
+				"children" : {
+					"__type" : "snippets",
+					"items" : [ ]
+				},
+				"createEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"createTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2026-06-11T10:54:16.246479-05:00"
+					}
+				},
+				"editEmail" : {
+					"__type" : "email",
+					"emailString" : "<unknown>"
+				},
+				"editTime" : {
+					"__type" : "time",
+					"time" : {
+						"__type" : "dateAndTime",
+						"dateAndTimeString" : "2026-06-15T06:26:53.205324-05:00"
+					}
+				},
+				"uid" : {
+					"__type" : "uid",
+					"uidString" : "FYAC+wBaRmWRPQMJpRKFUQ=="
+				},
+				"paragraphStyle" : {
+					"__type" : "textStyle"
+				},
+				"string" : "Scripts can define properties that are accessed through automatically generated getter and setter methods. For example, the method described on the [[SmaCC Transformation Toolkit methods]] page uses `temporaryVariables` and `functions`, and these properties are defined by a property rule:\n{{gtExample:GtSmaCCTransformationExamples>>properties|noCode|previewShow=gtSimpleEditorFor:|previewHeight=200}}\n\nProperties can be local or global. Local properties are initialized to `nil` for each file being transformed. Global properties retain their values across transformed files.\n\nGlobal properties are useful for expensive computations whose results are reused for every processed file. For example, you might load an external file that controls the rules. You do not want to load that file for every source file, especially when processing thousands of files. Instead, you can initialize the global property once using {{gtMethod:SmaCCRewriteMatchContext>>#initializeGlobalProperty:withValueFrom:}} and then access its value while processing other files.\n\nTo initialize properties before other rules are applied, it is common to create a rewrite rule that matches the top-level AST node. In the rewrite transformation, perform the required initialization and then call `self continue`.\n\nTo match the top-level AST node, you can either match the node type returned by the parser, or match {{gtClass:SmaCCParseNode}} with a matching expression such as `match parent isNil`."
+			}
+		]
+	},
+	"createEmail" : {
+		"__type" : "email",
+		"emailString" : "<unknown>"
+	},
+	"createTime" : {
+		"__type" : "time",
+		"time" : {
+			"__type" : "dateAndTime",
+			"dateAndTimeString" : "2026-06-11T10:53:58.629807-05:00"
+		}
+	},
+	"editEmail" : {
+		"__type" : "email",
+		"emailString" : "<unknown>"
+	},
+	"editTime" : {
+		"__type" : "time",
+		"time" : {
+			"__type" : "dateAndTime",
+			"dateAndTimeString" : "2026-06-11T10:54:45.89707-05:00"
+		}
+	},
+	"pageType" : {
+		"__type" : "namedPage",
+		"title" : "SmaCC Transformation Toolkit properties"
+	},
+	"uid" : {
+		"__type" : "uuid",
+		"uuid" : "f4aa698c-531b-49a3-9ab9-f0e7ab5aca38"
+	}
+}

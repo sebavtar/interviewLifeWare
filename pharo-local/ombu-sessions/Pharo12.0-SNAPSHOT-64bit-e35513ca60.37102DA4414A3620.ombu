@@ -1,0 +1,3926 @@
+OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:56.775725+00:00' ],
+		#prior : OmReference [ 'Pharo12.0-SNAPSHOT-64bit-e35513ca60.370F954592202AC0', '1' ],
+		#self : OmReference [ '1' ]
+	},
+	#content : EpMonticelloVersionsLoad {
+		#versionNames : OrderedCollection [
+			'BaselineOfLifewareHr-CompatibleUserName.1790268573'
+		]
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:56.778201+00:00' ],
+		#trigger : OmReference [ '1' ],
+		#prior : @4,
+		#self : OmReference [ '2' ]
+	},
+	#content : EpPackageAddition {
+		#packageName : #BaselineOfLifewareHr
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:56.880118+00:00' ],
+		#trigger : OmReference [ '1' ],
+		#prior : OmReference [ '2' ],
+		#self : OmReference [ '3' ]
+	},
+	#content : EpPackageTagAddition {
+		#packageTagName : #Uncategorized,
+		#packageName : #BaselineOfLifewareHr
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:56.883398+00:00' ],
+		#trigger : OmReference [ '1' ],
+		#prior : OmReference [ '3' ],
+		#self : OmReference [ '4' ]
+	},
+	#content : EpClassAddition {
+		#class : RGClassDefinition {
+			#annotations : IdentityDictionary {
+				#superclassName : #BaselineOf,
+				#definitionSource : 'BaselineOf << #BaselineOfLifewareHr\r\tslots: {};\r\tpackage: \'BaselineOfLifewareHr\'',
+				#traitCompositionSource : '{}'
+			},
+			#name : #BaselineOfLifewareHr,
+			#methods : IdentityDictionary { },
+			#protocols : Set [ ],
+			#instanceVariables : OrderedCollection [ ],
+			#metaClass : RGMetaclassDefinition {
+				#annotations : IdentityDictionary {
+					#definitionSource : 'BaselineOf class << BaselineOfLifewareHr class\r\tslots: {}',
+					#traitCompositionSource : '{}'
+				},
+				#name : #'BaselineOfLifewareHr class',
+				#methods : IdentityDictionary { },
+				#protocols : Set [ ],
+				#instanceVariables : OrderedCollection [ ],
+				#baseClass : @8
+			},
+			#comment : RGCommentDefinition {
+				#annotations : IdentityDictionary {
+					#isMeta : false,
+					#className : #BaselineOfLifewareHr
+				},
+				#parent : @8,
+				#content : ''
+			},
+			#classVariables : OrderedCollection [ ],
+			#package : RGPackageDefinition {
+				#name : #BaselineOfLifewareHr,
+				#definedClasses : IdentityDictionary { },
+				#definedMethods : IdentityDictionary { },
+				#extensionMethods : IdentityDictionary { }
+			},
+			#packageTag : #Uncategorized,
+			#sharedPools : OrderedCollection [ ]
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:57.489261+00:00' ],
+		#trigger : OmReference [ '1' ],
+		#prior : OmReference [ '4' ],
+		#self : OmReference [ '5' ]
+	},
+	#content : EpProtocolAddition {
+		#behavior : RGMetaclassDefinition {
+			#annotations : IdentityDictionary {
+				#definitionSource : 'BaselineOf class << BaselineOfLifewareHr class\r\tslots: {}',
+				#traitCompositionSource : '{}'
+			},
+			#name : #'BaselineOfLifewareHr class',
+			#methods : IdentityDictionary { },
+			#protocols : Set [ ],
+			#instanceVariables : OrderedCollection [ ],
+			#baseClass : RGClassDefinition {
+				#annotations : IdentityDictionary {
+					#superclassName : #BaselineOf,
+					#definitionSource : 'BaselineOf << #BaselineOfLifewareHr\r\tslots: {};\r\tpackage: \'BaselineOfLifewareHr\'',
+					#traitCompositionSource : '{}'
+				},
+				#name : #BaselineOfLifewareHr,
+				#methods : IdentityDictionary { },
+				#protocols : Set [ ],
+				#instanceVariables : OrderedCollection [ ],
+				#metaClass : @8,
+				#comment : RGCommentDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #BaselineOfLifewareHr
+					},
+					#parent : @13,
+					#content : ''
+				},
+				#classVariables : OrderedCollection [ ],
+				#package : RGPackageDefinition {
+					#name : #BaselineOfLifewareHr,
+					#definedClasses : IdentityDictionary { },
+					#definedMethods : IdentityDictionary { },
+					#extensionMethods : IdentityDictionary { }
+				},
+				#packageTag : #Uncategorized,
+				#sharedPools : OrderedCollection [ ]
+			}
+		},
+		#protocol : #loading
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:57.493052+00:00' ],
+		#trigger : OmReference [ '1' ],
+		#prior : OmReference [ '5' ],
+		#self : OmReference [ '6' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : true,
+				#className : #'BaselineOfLifewareHr class'
+			},
+			#name : #loadLepiter,
+			#protocol : #loading,
+			#sourceCode : 'loadLepiter\r\t| defaultDatabase currentProperties |\r\t(FileLocator imageDirectory / \'pharo-local\' / \'lepiter\') asFileReference\r\t\tensureCreateDirectory.\r\tdefaultDatabase := LeDatabasesRegistry defaultLogicalDatabase.\r\tcurrentProperties := defaultDatabase properties.\r\tcurrentProperties\r\t\taddRegisteredDirectory: FileLocator imageDirectory / \'pharo-local\' / \'iceberg\' / \'lifeware-sa\'\r\t\t\t\t/ \'programmingExerciseImageSetup\' / \'lepiter\'.\r\tdefaultDatabase reload',
+			#stamp : '',
+			#package : #BaselineOfLifewareHr
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:57.495302+00:00' ],
+		#trigger : OmReference [ '1' ],
+		#prior : OmReference [ '6' ],
+		#self : OmReference [ '7' ]
+	},
+	#content : EpProtocolAddition {
+		#behavior : RGClassDefinition {
+			#annotations : IdentityDictionary {
+				#superclassName : #BaselineOf,
+				#definitionSource : 'BaselineOf << #BaselineOfLifewareHr\r\tslots: {};\r\tpackage: \'BaselineOfLifewareHr\'',
+				#traitCompositionSource : '{}'
+			},
+			#name : #BaselineOfLifewareHr,
+			#methods : IdentityDictionary { },
+			#protocols : Set [ ],
+			#instanceVariables : OrderedCollection [ ],
+			#metaClass : RGMetaclassDefinition {
+				#annotations : IdentityDictionary {
+					#definitionSource : 'BaselineOf class << BaselineOfLifewareHr class\r\tslots: {}',
+					#traitCompositionSource : '{}'
+				},
+				#name : #'BaselineOfLifewareHr class',
+				#methods : IdentityDictionary { },
+				#protocols : Set [ ],
+				#instanceVariables : OrderedCollection [ ],
+				#baseClass : @8
+			},
+			#comment : RGCommentDefinition {
+				#annotations : IdentityDictionary {
+					#isMeta : false,
+					#className : #BaselineOfLifewareHr
+				},
+				#parent : @8,
+				#content : ''
+			},
+			#classVariables : OrderedCollection [ ],
+			#package : RGPackageDefinition {
+				#name : #BaselineOfLifewareHr,
+				#definedClasses : IdentityDictionary { },
+				#definedMethods : IdentityDictionary { },
+				#extensionMethods : IdentityDictionary { }
+			},
+			#packageTag : #Uncategorized,
+			#sharedPools : OrderedCollection [ ]
+		},
+		#protocol : #baseline
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:57.497643+00:00' ],
+		#trigger : OmReference [ '1' ],
+		#prior : OmReference [ '7' ],
+		#self : OmReference [ '8' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : false,
+				#className : #BaselineOfLifewareHr
+			},
+			#name : #'baseline:',
+			#protocol : #baseline,
+			#sourceCode : 'baseline: spec\r\t<baseline>\r\t^ spec\r\t\tfor: #common\r\t\tdo: [ spec postLoadDoIt: #postload:package:.\r\r\t\t\tspec package: \'LifewareHr\'.\r\t\t\tspec package: \'LifewareExercise\' ]',
+			#stamp : '',
+			#package : #BaselineOfLifewareHr
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:57.499351+00:00' ],
+		#trigger : OmReference [ '1' ],
+		#prior : OmReference [ '8' ],
+		#self : OmReference [ '9' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : false,
+				#className : #BaselineOfLifewareHr
+			},
+			#name : #'postload:package:',
+			#protocol : #baseline,
+			#sourceCode : 'postload: loader package: packageSpec\r\tself class loadLepiter.',
+			#stamp : '',
+			#package : #BaselineOfLifewareHr
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:57.603848+00:00' ],
+		#prior : OmReference [ '9' ],
+		#self : OmReference [ '10' ]
+	},
+	#content : EpMonticelloVersionsLoad {
+		#versionNames : OrderedCollection [
+			'LifewareHr-CompatibleUserName.1790268573'
+		]
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:57.605657+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : @4,
+		#self : OmReference [ '11' ]
+	},
+	#content : EpPackageAddition {
+		#packageName : #LifewareHr
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:57.734545+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '11' ],
+		#self : OmReference [ '12' ]
+	},
+	#content : EpPackageTagAddition {
+		#packageTagName : #Uncategorized,
+		#packageName : #LifewareHr
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:57.737083+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '12' ],
+		#self : OmReference [ '13' ]
+	},
+	#content : EpClassAddition {
+		#class : RGClassDefinition {
+			#annotations : IdentityDictionary {
+				#superclassName : #GtHomeSection,
+				#definitionSource : 'GtHomeSection << #LwHomeSection\r\tslots: {};\r\tpackage: \'LifewareHr\'',
+				#traitCompositionSource : '{}'
+			},
+			#name : #LwHomeSection,
+			#methods : IdentityDictionary { },
+			#protocols : Set [ ],
+			#instanceVariables : OrderedCollection [ ],
+			#metaClass : RGMetaclassDefinition {
+				#annotations : IdentityDictionary {
+					#definitionSource : 'GtHomeSection class << LwHomeSection class\r\tslots: {}',
+					#traitCompositionSource : '{}'
+				},
+				#name : #'LwHomeSection class',
+				#methods : IdentityDictionary { },
+				#protocols : Set [ ],
+				#instanceVariables : OrderedCollection [ ],
+				#baseClass : @8
+			},
+			#comment : RGCommentDefinition {
+				#annotations : IdentityDictionary {
+					#isMeta : false,
+					#className : #LwHomeSection
+				},
+				#parent : @8,
+				#content : ''
+			},
+			#classVariables : OrderedCollection [ ],
+			#package : RGPackageDefinition {
+				#name : #LifewareHr,
+				#definedClasses : IdentityDictionary { },
+				#definedMethods : IdentityDictionary { },
+				#extensionMethods : IdentityDictionary { }
+			},
+			#packageTag : #Uncategorized,
+			#sharedPools : OrderedCollection [ ]
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:57.799723+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '13' ],
+		#self : OmReference [ '14' ]
+	},
+	#content : EpClassAddition {
+		#class : RGClassDefinition {
+			#annotations : IdentityDictionary {
+				#superclassName : #Object,
+				#definitionSource : 'Object << #LifewareProgrammingExerciseSubmitter\r\tslots: {};\r\tpackage: \'LifewareHr\'',
+				#traitCompositionSource : '{}'
+			},
+			#name : #LifewareProgrammingExerciseSubmitter,
+			#methods : IdentityDictionary { },
+			#protocols : Set [ ],
+			#instanceVariables : OrderedCollection [ ],
+			#metaClass : RGMetaclassDefinition {
+				#annotations : IdentityDictionary {
+					#definitionSource : 'Object class << LifewareProgrammingExerciseSubmitter class\r\tslots: {}',
+					#traitCompositionSource : '{}'
+				},
+				#name : #'LifewareProgrammingExerciseSubmitter class',
+				#methods : IdentityDictionary { },
+				#protocols : Set [ ],
+				#instanceVariables : OrderedCollection [ ],
+				#baseClass : @8
+			},
+			#comment : RGCommentDefinition {
+				#annotations : IdentityDictionary {
+					#isMeta : false,
+					#className : #LifewareProgrammingExerciseSubmitter
+				},
+				#parent : @8,
+				#content : ''
+			},
+			#classVariables : OrderedCollection [ ],
+			#package : RGPackageDefinition {
+				#name : #LifewareHr,
+				#definedClasses : IdentityDictionary { },
+				#definedMethods : IdentityDictionary { },
+				#extensionMethods : IdentityDictionary { }
+			},
+			#packageTag : #Uncategorized,
+			#sharedPools : OrderedCollection [ ]
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:57.90021+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '14' ],
+		#self : OmReference [ '15' ]
+	},
+	#content : EpClassAddition {
+		#class : RGClassDefinition {
+			#annotations : IdentityDictionary {
+				#superclassName : #Object,
+				#definitionSource : 'Object << #LwStartup\r\tslots: {};\r\tpackage: \'LifewareHr\'',
+				#traitCompositionSource : '{}'
+			},
+			#name : #LwStartup,
+			#methods : IdentityDictionary { },
+			#protocols : Set [ ],
+			#instanceVariables : OrderedCollection [ ],
+			#metaClass : RGMetaclassDefinition {
+				#annotations : IdentityDictionary {
+					#definitionSource : 'Object class << LwStartup class\r\tslots: { #firstStart . #lepiterHasLoaded }',
+					#traitCompositionSource : '{}'
+				},
+				#name : #'LwStartup class',
+				#methods : IdentityDictionary { },
+				#protocols : Set [ ],
+				#instanceVariables : OrderedCollection [
+					RGClassInstanceVariableDefinition {
+						#annotations : IdentityDictionary {
+							#isMeta : true,
+							#className : #'LwStartup class'
+						},
+						#name : #firstStart,
+						#parent : @13
+					},
+					RGClassInstanceVariableDefinition {
+						#annotations : IdentityDictionary {
+							#isMeta : true,
+							#className : #'LwStartup class'
+						},
+						#name : #lepiterHasLoaded,
+						#parent : @13
+					}
+				],
+				#baseClass : @8
+			},
+			#comment : RGCommentDefinition {
+				#annotations : IdentityDictionary {
+					#isMeta : false,
+					#className : #LwStartup
+				},
+				#parent : @8,
+				#content : ''
+			},
+			#classVariables : OrderedCollection [ ],
+			#package : RGPackageDefinition {
+				#name : #LifewareHr,
+				#definedClasses : IdentityDictionary { },
+				#definedMethods : IdentityDictionary { },
+				#extensionMethods : IdentityDictionary { }
+			},
+			#packageTag : #Uncategorized,
+			#sharedPools : OrderedCollection [ ]
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:57.938768+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '15' ],
+		#self : OmReference [ '16' ]
+	},
+	#content : EpProtocolAddition {
+		#behavior : RGClassDefinition {
+			#annotations : IdentityDictionary {
+				#superclassName : #BlElement,
+				#definitionSource : 'BlElement << #GtHome\r\tslots: { #sectionsHolder . #feedElement . #notificationsElement . #knowledgeBase };\r\ttag: \'UI\';\r\tpackage: \'GToolkit-World\'',
+				#traitCompositionSource : '{}'
+			},
+			#name : #GtHome,
+			#methods : IdentityDictionary { },
+			#protocols : Set [ ],
+			#instanceVariables : OrderedCollection [
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #GtHome
+					},
+					#name : #sectionsHolder,
+					#parent : @8
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #GtHome
+					},
+					#name : #feedElement,
+					#parent : @8
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #GtHome
+					},
+					#name : #notificationsElement,
+					#parent : @8
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #GtHome
+					},
+					#name : #knowledgeBase,
+					#parent : @8
+				}
+			],
+			#metaClass : RGMetaclassDefinition {
+				#annotations : IdentityDictionary {
+					#definitionSource : 'BlElement class << GtHome class',
+					#traitCompositionSource : '{}'
+				},
+				#name : #'GtHome class',
+				#methods : IdentityDictionary { },
+				#protocols : Set [ ],
+				#instanceVariables : OrderedCollection [ ],
+				#baseClass : @8
+			},
+			#comment : RGCommentDefinition {
+				#annotations : IdentityDictionary {
+					#isMeta : false,
+					#className : #GtHome
+				},
+				#parent : @8,
+				#content : ''
+			},
+			#classVariables : OrderedCollection [ ],
+			#package : RGPackageDefinition {
+				#name : #GToolkit-World,
+				#definedClasses : IdentityDictionary { },
+				#definedMethods : IdentityDictionary { },
+				#extensionMethods : IdentityDictionary { }
+			},
+			#packageTag : #UI,
+			#sharedPools : OrderedCollection [ ]
+		},
+		#protocol : #'*LifewareHr'
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:57.941881+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '16' ],
+		#self : OmReference [ '17' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : false,
+				#className : #GtHome
+			},
+			#name : #lwExerciseSection,
+			#protocol : #'*LifewareHr',
+			#sourceCode : 'lwExerciseSection\r\t<gtHomeSection>\r\t^ LwHomeSection new\r\t\tpriority: 10',
+			#stamp : '',
+			#package : #LifewareHr
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:57.942853+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '17' ],
+		#self : OmReference [ '18' ]
+	},
+	#content : EpProtocolAddition {
+		#behavior : RGClassDefinition {
+			#annotations : IdentityDictionary {
+				#superclassName : #AbstractTutorial,
+				#definitionSource : 'AbstractTutorial << #PharoSyntaxTutorial\r\tslots: {};\r\tpackage: \'ProfStef-Core\'',
+				#traitCompositionSource : '{}'
+			},
+			#name : #PharoSyntaxTutorial,
+			#methods : IdentityDictionary { },
+			#protocols : Set [ ],
+			#instanceVariables : OrderedCollection [ ],
+			#metaClass : RGMetaclassDefinition {
+				#annotations : IdentityDictionary {
+					#definitionSource : 'AbstractTutorial class << PharoSyntaxTutorial class\r\tslots: {}',
+					#traitCompositionSource : '{}'
+				},
+				#name : #'PharoSyntaxTutorial class',
+				#methods : IdentityDictionary { },
+				#protocols : Set [ ],
+				#instanceVariables : OrderedCollection [ ],
+				#baseClass : @8
+			},
+			#comment : RGCommentDefinition {
+				#annotations : IdentityDictionary {
+					#isMeta : false,
+					#className : #PharoSyntaxTutorial
+				},
+				#parent : @8,
+				#content : 'The default Pharo tutorial to learn the Pharo syntax',
+				#stamp : ''
+			},
+			#classVariables : OrderedCollection [ ],
+			#package : RGPackageDefinition {
+				#name : #ProfStef-Core,
+				#definedClasses : IdentityDictionary { },
+				#definedMethods : IdentityDictionary { },
+				#extensionMethods : IdentityDictionary { }
+			},
+			#packageTag : #Uncategorized,
+			#sharedPools : OrderedCollection [ ]
+		},
+		#protocol : #'*LifewareHr'
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:57.980743+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '18' ],
+		#self : OmReference [ '19' ]
+	},
+	#content : EpProtocolRemoval {
+		#behavior : RGClassDefinition {
+			#annotations : IdentityDictionary {
+				#superclassName : #AbstractTutorial,
+				#definitionSource : 'AbstractTutorial << #PharoSyntaxTutorial\r\tslots: {};\r\tpackage: \'ProfStef-Core\'',
+				#traitCompositionSource : '{}'
+			},
+			#name : #PharoSyntaxTutorial,
+			#methods : IdentityDictionary { },
+			#protocols : Set [ ],
+			#instanceVariables : OrderedCollection [ ],
+			#metaClass : RGMetaclassDefinition {
+				#annotations : IdentityDictionary {
+					#definitionSource : 'AbstractTutorial class << PharoSyntaxTutorial class\r\tslots: {}',
+					#traitCompositionSource : '{}'
+				},
+				#name : #'PharoSyntaxTutorial class',
+				#methods : IdentityDictionary { },
+				#protocols : Set [ ],
+				#instanceVariables : OrderedCollection [ ],
+				#baseClass : @8
+			},
+			#comment : RGCommentDefinition {
+				#annotations : IdentityDictionary {
+					#isMeta : false,
+					#className : #PharoSyntaxTutorial
+				},
+				#parent : @8,
+				#content : 'The default Pharo tutorial to learn the Pharo syntax',
+				#stamp : ''
+			},
+			#classVariables : OrderedCollection [ ],
+			#package : RGPackageDefinition {
+				#name : #ProfStef-Core,
+				#definedClasses : IdentityDictionary { },
+				#definedMethods : IdentityDictionary { },
+				#extensionMethods : IdentityDictionary { }
+			},
+			#packageTag : #Uncategorized,
+			#sharedPools : OrderedCollection [ ]
+		},
+		#protocol : #interactive
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:57.984545+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '19' ],
+		#self : OmReference [ '20' ]
+	},
+	#content : EpMethodModification {
+		#oldMethod : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : false,
+				#className : #PharoSyntaxTutorial
+			},
+			#name : #divideTwoByZero,
+			#protocol : #interactive,
+			#sourceCode : 'divideTwoByZero\r\t2/0.\r\r\t"Oops! 2/0 raises a ZeroDivide exception. So the debugger opens to let you fix the code.\r\r\t- Remove the line of code above.\r\t- Right-click and select \'Accept\' to compile the new version of the method\r\t- click the button \'Proceed\' to continue execution."\r\r\tProfStef next',
+			#stamp : '',
+			#package : #LifewareHr
+		},
+		#newMethod : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : false,
+				#className : #PharoSyntaxTutorial
+			},
+			#name : #divideTwoByZero,
+			#protocol : #'*LifewareHr',
+			#sourceCode : 'divideTwoByZero\r\t2/0.\r\r\t"Oops! 2/0 raises a ZeroDivide exception. So the debugger opens to let you fix the code.\r\r\t- Remove the line of code above.\r\t- Right-click and select \'Accept\' to compile the new version of the method\r\t- click the button \'Proceed\' to continue execution."\r\r\tProfStef next',
+			#stamp : '',
+			#package : #LifewareHr
+		},
+		#classPackageName : #ProfStef-Core
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:57.987533+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '20' ],
+		#self : OmReference [ '21' ]
+	},
+	#content : EpMethodModification {
+		#oldMethod : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : false,
+				#className : #PharoSyntaxTutorial
+			},
+			#name : #divideTwoByZero,
+			#protocol : #interactive,
+			#sourceCode : 'divideTwoByZero\r\t2/0.\r\r\t"Oops! 2/0 raises a ZeroDivide exception. So the debugger opens to let you fix the code.\r\r\t- Remove the line of code above.\r\t- Click on \'Save\' button (bottom left) to compile the new version of the method\r\t- click the button \'Proceed\' (first button on top right) to continue execution."',
+			#stamp : '',
+			#package : #LifewareHr
+		},
+		#newMethod : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : false,
+				#className : #PharoSyntaxTutorial
+			},
+			#name : #divideTwoByZero,
+			#protocol : #'*LifewareHr',
+			#sourceCode : 'divideTwoByZero\r\t2/0.\r\r\t"Oops! 2/0 raises a ZeroDivide exception. So the debugger opens to let you fix the code.\r\r\t- Remove the line of code above.\r\t- Click on \'Save\' button (bottom left) to compile the new version of the method\r\t- click the button \'Proceed\' (first button on top right) to continue execution."',
+			#stamp : '',
+			#package : #LifewareHr
+		},
+		#classPackageName : #ProfStef-Core
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:57.989527+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '21' ],
+		#self : OmReference [ '22' ]
+	},
+	#content : EpMethodModification {
+		#oldMethod : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : false,
+				#className : #PharoSyntaxTutorial
+			},
+			#name : #divideTwoByZero,
+			#protocol : #'*LifewareHr',
+			#sourceCode : 'divideTwoByZero\r\t2/0.\r\r\t"Oops! 2/0 raises a ZeroDivide exception. So the debugger opens to let you fix the code.\r\r\t- Remove the line of code above.\r\t- Right-click and select \'Accept\' to compile the new version of the method\r\t- click the button \'Proceed\' to continue execution."\r\r\tProfStef next',
+			#stamp : '',
+			#package : #LifewareHr
+		},
+		#newMethod : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : false,
+				#className : #PharoSyntaxTutorial
+			},
+			#name : #divideTwoByZero,
+			#protocol : #'*LifewareHr',
+			#sourceCode : 'divideTwoByZero\r\t2/0.\r\r\t"Oops! 2/0 raises a ZeroDivide exception. So the debugger opens to let you fix the code.\r\r\t- Remove the line of code above.\r\t- Click on \'Save\' button (bottom left) to compile the new version of the method\r\t- click the button \'Proceed\' (first button on top right) to continue execution."',
+			#stamp : '',
+			#package : #LifewareHr
+		},
+		#classPackageName : #ProfStef-Core
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:57.99016+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '22' ],
+		#self : OmReference [ '23' ]
+	},
+	#content : EpProtocolAddition {
+		#behavior : RGClassDefinition {
+			#annotations : IdentityDictionary {
+				#superclassName : #CodeChunk,
+				#definitionSource : 'CodeChunk << #DoItChunk\r\tslots: {};\r\ttag: \'Chunks\';\r\tpackage: \'CodeImport\'',
+				#traitCompositionSource : '{}'
+			},
+			#name : #DoItChunk,
+			#methods : IdentityDictionary { },
+			#protocols : Set [ ],
+			#instanceVariables : OrderedCollection [ ],
+			#metaClass : RGMetaclassDefinition {
+				#annotations : IdentityDictionary {
+					#definitionSource : 'CodeChunk class << DoItChunk class\r\tslots: {}',
+					#traitCompositionSource : '{}'
+				},
+				#name : #'DoItChunk class',
+				#methods : IdentityDictionary { },
+				#protocols : Set [ ],
+				#instanceVariables : OrderedCollection [ ],
+				#baseClass : @8
+			},
+			#comment : RGCommentDefinition {
+				#annotations : IdentityDictionary {
+					#isMeta : false,
+					#className : #DoItChunk
+				},
+				#parent : @8,
+				#content : 'I represent the declaration of some code to evaluate.  My contents are the code to evaluate.\r\rSending me the message #import makes me evaluate the code and return the result of the computation.\r\rBe careful, my #import method also handles ChangeSet interaction so far, handling Changeset preambles and Postscripts.',
+				#stamp : ''
+			},
+			#classVariables : OrderedCollection [ ],
+			#package : RGPackageDefinition {
+				#name : #CodeImport,
+				#definedClasses : IdentityDictionary { },
+				#definedMethods : IdentityDictionary { },
+				#extensionMethods : IdentityDictionary { }
+			},
+			#packageTag : #Chunks,
+			#sharedPools : OrderedCollection [ ]
+		},
+		#protocol : #'*LifewareHr'
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:57.99045+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '23' ],
+		#self : OmReference [ '24' ]
+	},
+	#content : EpProtocolRemoval {
+		#behavior : RGClassDefinition {
+			#annotations : IdentityDictionary {
+				#superclassName : #CodeChunk,
+				#definitionSource : 'CodeChunk << #DoItChunk\r\tslots: {};\r\ttag: \'Chunks\';\r\tpackage: \'CodeImport\'',
+				#traitCompositionSource : '{}'
+			},
+			#name : #DoItChunk,
+			#methods : IdentityDictionary { },
+			#protocols : Set [ ],
+			#instanceVariables : OrderedCollection [ ],
+			#metaClass : RGMetaclassDefinition {
+				#annotations : IdentityDictionary {
+					#definitionSource : 'CodeChunk class << DoItChunk class\r\tslots: {}',
+					#traitCompositionSource : '{}'
+				},
+				#name : #'DoItChunk class',
+				#methods : IdentityDictionary { },
+				#protocols : Set [ ],
+				#instanceVariables : OrderedCollection [ ],
+				#baseClass : @8
+			},
+			#comment : RGCommentDefinition {
+				#annotations : IdentityDictionary {
+					#isMeta : false,
+					#className : #DoItChunk
+				},
+				#parent : @8,
+				#content : 'I represent the declaration of some code to evaluate.  My contents are the code to evaluate.\r\rSending me the message #import makes me evaluate the code and return the result of the computation.\r\rBe careful, my #import method also handles ChangeSet interaction so far, handling Changeset preambles and Postscripts.',
+				#stamp : ''
+			},
+			#classVariables : OrderedCollection [ ],
+			#package : RGPackageDefinition {
+				#name : #CodeImport,
+				#definedClasses : IdentityDictionary { },
+				#definedMethods : IdentityDictionary { },
+				#extensionMethods : IdentityDictionary { }
+			},
+			#packageTag : #Chunks,
+			#sharedPools : OrderedCollection [ ]
+		},
+		#protocol : #importing
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:57.992757+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '24' ],
+		#self : OmReference [ '25' ]
+	},
+	#content : EpMethodModification {
+		#oldMethod : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : false,
+				#className : #DoItChunk
+			},
+			#name : #'importFor:logSource:',
+			#protocol : #importing,
+			#sourceCode : 'importFor: requestor logSource: logSource\r\r\t| ast |\r\t(contents beginsWith: \'----\') ifTrue: [ ^ self ].\r\r\tself class codeSupportAnnouncer announce: (DoItChunkImported new\r\t\t\t contents: contents;\r\t\t\t logSource: logSource;\r\t\t\t yourself).\r\r\t"The package and class creation code got updated in Pharo but Monticello rely on this code. In order to not break the compatibility we are now checking if the code to import is this code and we handle it in another way."\r\tast := RBParser parseExpression: contents.\r\t(self isPackageAddition: ast) ifTrue: [ ^ self packageOrganizer ensurePackageMatching: ast arguments first value ].\r\t(OldClassDefinitionBuilder isOldClassCreation: ast) ifTrue: [ ^ OldClassDefinitionBuilder buildFromAST: ast ].\r\r\t^ self class compiler class new\r\t\t  source: contents;\r\t\t  requestor: requestor;\r\t\t  logged: logSource;\r\t\t  evaluate',
+			#stamp : '',
+			#package : #LifewareHr
+		},
+		#newMethod : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : false,
+				#className : #DoItChunk
+			},
+			#name : #'importFor:logSource:',
+			#protocol : #'*LifewareHr',
+			#sourceCode : 'importFor: requestor logSource: logSource\r\r\t| ast |\r\t(contents beginsWith: \'----\') ifTrue: [ ^ self ].\r\r\tself class codeSupportAnnouncer announce: (DoItChunkImported new\r\t\t\t contents: contents;\r\t\t\t logSource: logSource;\r\t\t\t yourself).\r\r\t"The package and class creation code got updated in Pharo but Monticello rely on this code. In order to not break the compatibility we are now checking if the code to import is this code and we handle it in another way."\r\tast := RBParser parseExpression: contents.\r\t(self isPackageAddition: ast) ifTrue: [ ^ self packageOrganizer ensurePackageMatching: ast arguments first value ].\r\t(OldClassDefinitionBuilder isOldClassCreation: ast) ifTrue: [ ^ OldClassDefinitionBuilder buildFromAST: ast ].\r\r\t^ self class compiler class new\r\t\t  source: contents;\r\t\t  requestor: requestor;\r\t\t  logged: logSource;\r\t\t  evaluate',
+			#stamp : '',
+			#package : #LifewareHr
+		},
+		#classPackageName : #CodeImport
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:57.995157+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '25' ],
+		#self : OmReference [ '26' ]
+	},
+	#content : EpMethodModification {
+		#oldMethod : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : false,
+				#className : #DoItChunk
+			},
+			#name : #'importFor:logSource:',
+			#protocol : #importing,
+			#sourceCode : 'importFor: requestor logSource: logSource\r\t(contents beginsWith: \'----\') ifTrue: [ ^ self ].\r\r\tSystemAnnouncer uniqueInstance\r\t\tannounce: (DoItChunkImported new\r\t\t\t\tcontents: contents;\r\t\t\t\trequestor: requestor;\r\t\t\t\tlogSource: logSource;\r\t\t\t\tyourself).\r\r\t^ [ Smalltalk compiler class new\r\t\tsource: contents;\r\t\trequestor: requestor;\r\t\tlogged: logSource;\r\t\tevaluate ] on: InvalidGlobalName do: [  ]',
+			#stamp : '',
+			#package : #LifewareHr
+		},
+		#newMethod : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : false,
+				#className : #DoItChunk
+			},
+			#name : #'importFor:logSource:',
+			#protocol : #'*LifewareHr',
+			#sourceCode : 'importFor: requestor logSource: logSource\r\t(contents beginsWith: \'----\') ifTrue: [ ^ self ].\r\r\tSystemAnnouncer uniqueInstance\r\t\tannounce: (DoItChunkImported new\r\t\t\t\tcontents: contents;\r\t\t\t\trequestor: requestor;\r\t\t\t\tlogSource: logSource;\r\t\t\t\tyourself).\r\r\t^ [ Smalltalk compiler class new\r\t\tsource: contents;\r\t\trequestor: requestor;\r\t\tlogged: logSource;\r\t\tevaluate ] on: InvalidGlobalName do: [  ]',
+			#stamp : '',
+			#package : #LifewareHr
+		},
+		#classPackageName : #CodeImport
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:57.997637+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '26' ],
+		#self : OmReference [ '27' ]
+	},
+	#content : EpMethodModification {
+		#oldMethod : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : false,
+				#className : #DoItChunk
+			},
+			#name : #'importFor:logSource:',
+			#protocol : #'*LifewareHr',
+			#sourceCode : 'importFor: requestor logSource: logSource\r\r\t| ast |\r\t(contents beginsWith: \'----\') ifTrue: [ ^ self ].\r\r\tself class codeSupportAnnouncer announce: (DoItChunkImported new\r\t\t\t contents: contents;\r\t\t\t logSource: logSource;\r\t\t\t yourself).\r\r\t"The package and class creation code got updated in Pharo but Monticello rely on this code. In order to not break the compatibility we are now checking if the code to import is this code and we handle it in another way."\r\tast := RBParser parseExpression: contents.\r\t(self isPackageAddition: ast) ifTrue: [ ^ self packageOrganizer ensurePackageMatching: ast arguments first value ].\r\t(OldClassDefinitionBuilder isOldClassCreation: ast) ifTrue: [ ^ OldClassDefinitionBuilder buildFromAST: ast ].\r\r\t^ self class compiler class new\r\t\t  source: contents;\r\t\t  requestor: requestor;\r\t\t  logged: logSource;\r\t\t  evaluate',
+			#stamp : '',
+			#package : #LifewareHr
+		},
+		#newMethod : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : false,
+				#className : #DoItChunk
+			},
+			#name : #'importFor:logSource:',
+			#protocol : #'*LifewareHr',
+			#sourceCode : 'importFor: requestor logSource: logSource\r\t(contents beginsWith: \'----\') ifTrue: [ ^ self ].\r\r\tSystemAnnouncer uniqueInstance\r\t\tannounce: (DoItChunkImported new\r\t\t\t\tcontents: contents;\r\t\t\t\trequestor: requestor;\r\t\t\t\tlogSource: logSource;\r\t\t\t\tyourself).\r\r\t^ [ Smalltalk compiler class new\r\t\tsource: contents;\r\t\trequestor: requestor;\r\t\tlogged: logSource;\r\t\tevaluate ] on: InvalidGlobalName do: [  ]',
+			#stamp : '',
+			#package : #LifewareHr
+		},
+		#classPackageName : #CodeImport
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:57.998387+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '27' ],
+		#self : OmReference [ '28' ]
+	},
+	#content : EpProtocolAddition {
+		#behavior : RGClassDefinition {
+			#annotations : IdentityDictionary {
+				#superclassName : #ClassDescription,
+				#definitionSource : 'ClassDescription << #Class\r\tslots: { #subclasses . #name . #classPool . #sharedPools . #environment . #commentSourcePointer . #packageTag };\r\tsharedVariables: { #ObsoleteClasses };\r\ttag: \'Classes\';\r\tpackage: \'Kernel-CodeModel\'',
+				#traitCompositionSource : '{}'
+			},
+			#name : #Class,
+			#methods : IdentityDictionary { },
+			#protocols : Set [ ],
+			#instanceVariables : OrderedCollection [
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #Class
+					},
+					#name : #subclasses,
+					#parent : @8
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #Class
+					},
+					#name : #name,
+					#parent : @8
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #Class
+					},
+					#name : #classPool,
+					#parent : @8
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #Class
+					},
+					#name : #sharedPools,
+					#parent : @8
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #Class
+					},
+					#name : #environment,
+					#parent : @8
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #Class
+					},
+					#name : #commentSourcePointer,
+					#parent : @8
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #Class
+					},
+					#name : #packageTag,
+					#parent : @8
+				}
+			],
+			#metaClass : RGMetaclassDefinition {
+				#annotations : IdentityDictionary {
+					#definitionSource : 'ClassDescription class << Class class\r\tslots: {}',
+					#traitCompositionSource : '{}'
+				},
+				#name : #'Class class',
+				#methods : IdentityDictionary { },
+				#protocols : Set [ ],
+				#instanceVariables : OrderedCollection [ ],
+				#baseClass : @8
+			},
+			#comment : RGCommentDefinition {
+				#annotations : IdentityDictionary {
+					#isMeta : false,
+					#className : #Class
+				},
+				#parent : @8,
+				#content : 'I add a number of facilities to those in ClassDescription:\r\tA set of all my subclasses (defined in ClassDescription, but only used here and below)\r\tA name by which I can be found in a SystemDictionary\r\tA classPool for class variables shared between this class and its metaclass\r\tA list of sharedPools which probably should be supplanted by some better mechanism.\r\rMy instances describe the representation and behavior of objects. I add more comprehensive programming support facilities to the basic attributes of Behavior and the descriptive facilities of ClassDescription.\r\rThe slot \'subclasses\' is a redundant structure.  It is never used during execution, but is used by the development system to simplify or speed certain operations.\r\rWhen a class is removed from the system, we keep the instance in case it is still referenced. In that case, we declare the class as Obsolete.\rIn order to know if a class is obsolete or not, we save the instances in a weak identity set called ObsoleteClasses. When the class is not referenced anymore, the GC will collect the class and remove it totally from the system.\rNote: In the past we saved this information in the properties of the class but this is slower than the current solution. Maybe we could speed up the properties management.',
+				#stamp : ''
+			},
+			#classVariables : OrderedCollection [
+				RGClassVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #Class
+					},
+					#name : #ObsoleteClasses,
+					#parent : @8
+				}
+			],
+			#package : RGPackageDefinition {
+				#name : #Kernel-CodeModel,
+				#definedClasses : IdentityDictionary { },
+				#definedMethods : IdentityDictionary { },
+				#extensionMethods : IdentityDictionary { }
+			},
+			#packageTag : #Classes,
+			#sharedPools : OrderedCollection [ ]
+		},
+		#protocol : #'*LifewareHr'
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:57.999975+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '28' ],
+		#self : OmReference [ '29' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : false,
+				#className : #Class
+			},
+			#name : #'fileOutOnStream:',
+			#protocol : #'*LifewareHr',
+			#sourceCode : 'fileOutOnStream: internalStream\r\tinternalStream\r\t\theader;\r\t\ttimeStamp.\r\r\tself hasSharedPools\r\t\tifTrue: [ self shouldFileOutPools ifTrue: [ self fileOutSharedPoolsOn: internalStream ] ].\r\tself fileOutOn: internalStream',
+			#stamp : '',
+			#package : #LifewareHr
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.000819+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '29' ],
+		#self : OmReference [ '30' ]
+	},
+	#content : EpProtocolAddition {
+		#behavior : RGClassDefinition {
+			#annotations : IdentityDictionary {
+				#superclassName : #Object,
+				#definitionSource : 'Object << #ShiftClassBuilder\r\tslots: {\r\t\t\t #buildEnvironment .\r\t\t\t #installingEnvironment .\r\t\t\t #superclassName .\r\t\t\t #name .\r\t\t\t #layoutDefinition .\r\t\t\t #comment .\r\t\t\t #commentStamp .\r\t\t\t #superclass .\r\t\t\t #newMetaclass .\r\t\t\t #newClass .\r\t\t\t #oldClass .\r\t\t\t #oldMetaclass .\r\t\t\t #builderEnhancer .\r\t\t\t #extensibleProperties .\r\t\t\t #changeComparers .\r\t\t\t #changes .\r\t\t\t #metaSuperclass .\r\t\t\t #superclassResolver .\r\t\t\t #inRemake .\r\t\t\t #package .\r\t\t\t #tag };\r\tsharedVariables: { #BuilderEnhancer };\r\ttag: \'Builder\';\r\tpackage: \'Shift-ClassBuilder\'',
+				#traitCompositionSource : '{}'
+			},
+			#name : #ShiftClassBuilder,
+			#methods : IdentityDictionary { },
+			#protocols : Set [ ],
+			#instanceVariables : OrderedCollection [
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #ShiftClassBuilder
+					},
+					#name : #buildEnvironment,
+					#parent : @8
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #ShiftClassBuilder
+					},
+					#name : #installingEnvironment,
+					#parent : @8
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #ShiftClassBuilder
+					},
+					#name : #superclassName,
+					#parent : @8
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #ShiftClassBuilder
+					},
+					#name : #name,
+					#parent : @8
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #ShiftClassBuilder
+					},
+					#name : #layoutDefinition,
+					#parent : @8
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #ShiftClassBuilder
+					},
+					#name : #comment,
+					#parent : @8
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #ShiftClassBuilder
+					},
+					#name : #commentStamp,
+					#parent : @8
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #ShiftClassBuilder
+					},
+					#name : #superclass,
+					#parent : @8
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #ShiftClassBuilder
+					},
+					#name : #newMetaclass,
+					#parent : @8
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #ShiftClassBuilder
+					},
+					#name : #newClass,
+					#parent : @8
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #ShiftClassBuilder
+					},
+					#name : #oldClass,
+					#parent : @8
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #ShiftClassBuilder
+					},
+					#name : #oldMetaclass,
+					#parent : @8
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #ShiftClassBuilder
+					},
+					#name : #builderEnhancer,
+					#parent : @8
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #ShiftClassBuilder
+					},
+					#name : #extensibleProperties,
+					#parent : @8
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #ShiftClassBuilder
+					},
+					#name : #changeComparers,
+					#parent : @8
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #ShiftClassBuilder
+					},
+					#name : #changes,
+					#parent : @8
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #ShiftClassBuilder
+					},
+					#name : #metaSuperclass,
+					#parent : @8
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #ShiftClassBuilder
+					},
+					#name : #superclassResolver,
+					#parent : @8
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #ShiftClassBuilder
+					},
+					#name : #inRemake,
+					#parent : @8
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #ShiftClassBuilder
+					},
+					#name : #package,
+					#parent : @8
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #ShiftClassBuilder
+					},
+					#name : #tag,
+					#parent : @8
+				}
+			],
+			#metaClass : RGMetaclassDefinition {
+				#annotations : IdentityDictionary {
+					#definitionSource : 'Object class << ShiftClassBuilder class\r\tslots: {}',
+					#traitCompositionSource : '{}'
+				},
+				#name : #'ShiftClassBuilder class',
+				#methods : IdentityDictionary { },
+				#protocols : Set [ ],
+				#instanceVariables : OrderedCollection [ ],
+				#baseClass : @8
+			},
+			#comment : RGCommentDefinition {
+				#annotations : IdentityDictionary {
+					#isMeta : false,
+					#className : #ShiftClassBuilder
+				},
+				#parent : @8,
+				#content : 'I know how to create classes in the system.\rThe classes are nor installed or modifies other objects. That is part of the job of the ShiftClassInstaller.\r\rI can be extended by using a different builder enhancer. \rSee ShDefaultBuilderEnhancer for a default implementation. \r\rI can be used directly to create anonymous classes, but it is better if you use the anonymous class installer.\r\rI also can compare the old class with the configured new class to calculate the required changes.\r\rI\'m responsible to build class expressed with the fluid syntax.\r\r```st\rObject << #Point \r\tslots: { #x . #y };\r\ttag: \'Basics\';\r\tpackage: \'Kernel\'\r```\t\r\t\r### Design decisions\r\rThe KEY design decisions are:\r- The code snippet above should be able to be used for scripting (interactively).\r- The code snippet above must return a class builder \r- A class builder should offer two important messsage: \r-- `build` that returns a class but does not install it. \r-- `install` that installs the class in the system.\r\rTo manage class side slots and traits, I get all the instance side information in addition to the class side one.\rFor this the fillFromClass: method is responsible to convert all the class information into an information expected by the class builder. \r\rIn the future we would like to revisit the need for such fluid class builders and also revisit the API of the class builder.There are too many conversion and we should realigned the APIs with the class default values too. ',
+				#stamp : ''
+			},
+			#classVariables : OrderedCollection [
+				RGClassVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #ShiftClassBuilder
+					},
+					#name : #BuilderEnhancer,
+					#parent : @8
+				}
+			],
+			#package : RGPackageDefinition {
+				#name : #Shift-ClassBuilder,
+				#definedClasses : IdentityDictionary { },
+				#definedMethods : IdentityDictionary { },
+				#extensionMethods : IdentityDictionary { }
+			},
+			#packageTag : #Builder,
+			#sharedPools : OrderedCollection [ ]
+		},
+		#protocol : #'*LifewareHr'
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.003202+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '30' ],
+		#self : OmReference [ '31' ]
+	},
+	#content : EpMethodModification {
+		#oldMethod : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : false,
+				#className : #ShiftClassBuilder
+			},
+			#name : #validateClassName,
+			#protocol : #private,
+			#sourceCode : 'validateClassName\r\tname ifNil: [ ^self ].\r\r\t"I try to convert to symbol, if there is an error the next guard will catch it"\r\t[ name := name asSymbol ] on: Error do: [  ].\r\r\tname isSymbol ifFalse:[InvalidGlobalName\r\t\t\t\tsignal: \'Global names should be symbols\'\r\t\t\t\tfor: name].\r\r\tname isValidGlobalName ifFalse: [\r\t\tInvalidGlobalName signal: \'Class name is not a valid global name. It must start with uppercase letter and continue with alphanumeric characters or underscore. Default names used in class or trait templates are not allowed.\' for: name ].\r\r\tDangerousClassNotifier check: name',
+			#stamp : '',
+			#package : #LifewareHr
+		},
+		#newMethod : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : false,
+				#className : #ShiftClassBuilder
+			},
+			#name : #validateClassName,
+			#protocol : #'*LifewareHr',
+			#sourceCode : 'validateClassName\r\tname ifNil: [ ^self ].\r\r\t"I try to convert to symbol, if there is an error the next guard will catch it"\r\t[ name := name asSymbol ] on: Error do: [  ].\r\r\tname isSymbol ifFalse:[InvalidGlobalName\r\t\t\t\tsignal: \'Global names should be symbols\'\r\t\t\t\tfor: name].\r\r\tname isValidGlobalName ifFalse: [\r\t\tInvalidGlobalName signal: \'Class name is not a valid global name. It must start with uppercase letter and continue with alphanumeric characters or underscore. Default names used in class or trait templates are not allowed.\' for: name ].\r\r\tDangerousClassNotifier check: name',
+			#stamp : '',
+			#package : #LifewareHr
+		},
+		#classPackageName : #Shift-ClassBuilder
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.005778+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '31' ],
+		#self : OmReference [ '32' ]
+	},
+	#content : EpMethodModification {
+		#oldMethod : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : false,
+				#className : #ShiftClassBuilder
+			},
+			#name : #validateClassName,
+			#protocol : #private,
+			#sourceCode : 'validateClassName\r\tname ifNil: [ ^ self ].\t"I try to convert to symbol, if there is an error the next guard will catch it"\r\t[ name := name asSymbol ] on: Error do: [  ].\r\r\tname isSymbol\r\t\tifFalse: [ InvalidGlobalName signal: \'Global names should be symbols\' for: name ].\r\r\tname isValidGlobalName\r\t\tifFalse: [ InvalidGlobalName\r\t\t\t\tsignal: \'Class name is not a valid global name. It must start with uppercase letter and continue with alphanumeric characters or underscore. Default names used in class or trait templates are not allowed.\'\r\t\t\t\tfor: name ].\r\r\t(DangerousClassNotifier shouldNotBeRedefined: name)\r\t\tifTrue: [ InvalidGlobalName\r\t\t\t\tsignal: \'This class should not be redefined for stability reasons.\'\r\t\t\t\tfor: name ]',
+			#stamp : '',
+			#package : #LifewareHr
+		},
+		#newMethod : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : false,
+				#className : #ShiftClassBuilder
+			},
+			#name : #validateClassName,
+			#protocol : #'*LifewareHr',
+			#sourceCode : 'validateClassName\r\tname ifNil: [ ^ self ].\t"I try to convert to symbol, if there is an error the next guard will catch it"\r\t[ name := name asSymbol ] on: Error do: [  ].\r\r\tname isSymbol\r\t\tifFalse: [ InvalidGlobalName signal: \'Global names should be symbols\' for: name ].\r\r\tname isValidGlobalName\r\t\tifFalse: [ InvalidGlobalName\r\t\t\t\tsignal: \'Class name is not a valid global name. It must start with uppercase letter and continue with alphanumeric characters or underscore. Default names used in class or trait templates are not allowed.\'\r\t\t\t\tfor: name ].\r\r\t(DangerousClassNotifier shouldNotBeRedefined: name)\r\t\tifTrue: [ InvalidGlobalName\r\t\t\t\tsignal: \'This class should not be redefined for stability reasons.\'\r\t\t\t\tfor: name ]',
+			#stamp : '',
+			#package : #LifewareHr
+		},
+		#classPackageName : #Shift-ClassBuilder
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.007783+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '32' ],
+		#self : OmReference [ '33' ]
+	},
+	#content : EpMethodModification {
+		#oldMethod : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : false,
+				#className : #ShiftClassBuilder
+			},
+			#name : #validateClassName,
+			#protocol : #'*LifewareHr',
+			#sourceCode : 'validateClassName\r\tname ifNil: [ ^self ].\r\r\t"I try to convert to symbol, if there is an error the next guard will catch it"\r\t[ name := name asSymbol ] on: Error do: [  ].\r\r\tname isSymbol ifFalse:[InvalidGlobalName\r\t\t\t\tsignal: \'Global names should be symbols\'\r\t\t\t\tfor: name].\r\r\tname isValidGlobalName ifFalse: [\r\t\tInvalidGlobalName signal: \'Class name is not a valid global name. It must start with uppercase letter and continue with alphanumeric characters or underscore. Default names used in class or trait templates are not allowed.\' for: name ].\r\r\tDangerousClassNotifier check: name',
+			#stamp : '',
+			#package : #LifewareHr
+		},
+		#newMethod : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : false,
+				#className : #ShiftClassBuilder
+			},
+			#name : #validateClassName,
+			#protocol : #'*LifewareHr',
+			#sourceCode : 'validateClassName\r\tname ifNil: [ ^ self ].\t"I try to convert to symbol, if there is an error the next guard will catch it"\r\t[ name := name asSymbol ] on: Error do: [  ].\r\r\tname isSymbol\r\t\tifFalse: [ InvalidGlobalName signal: \'Global names should be symbols\' for: name ].\r\r\tname isValidGlobalName\r\t\tifFalse: [ InvalidGlobalName\r\t\t\t\tsignal: \'Class name is not a valid global name. It must start with uppercase letter and continue with alphanumeric characters or underscore. Default names used in class or trait templates are not allowed.\'\r\t\t\t\tfor: name ].\r\r\t(DangerousClassNotifier shouldNotBeRedefined: name)\r\t\tifTrue: [ InvalidGlobalName\r\t\t\t\tsignal: \'This class should not be redefined for stability reasons.\'\r\t\t\t\tfor: name ]',
+			#stamp : '',
+			#package : #LifewareHr
+		},
+		#classPackageName : #Shift-ClassBuilder
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.008312+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '33' ],
+		#self : OmReference [ '34' ]
+	},
+	#content : EpProtocolAddition {
+		#behavior : RGClassDefinition {
+			#annotations : IdentityDictionary {
+				#superclassName : #GtHomeSection,
+				#definitionSource : 'GtHomeSection << #LwHomeSection\r\tslots: {};\r\tpackage: \'LifewareHr\'',
+				#traitCompositionSource : '{}'
+			},
+			#name : #LwHomeSection,
+			#methods : IdentityDictionary { },
+			#protocols : Set [ ],
+			#instanceVariables : OrderedCollection [ ],
+			#metaClass : RGMetaclassDefinition {
+				#annotations : IdentityDictionary {
+					#definitionSource : 'GtHomeSection class << LwHomeSection class\r\tslots: {}',
+					#traitCompositionSource : '{}'
+				},
+				#name : #'LwHomeSection class',
+				#methods : IdentityDictionary { },
+				#protocols : Set [ ],
+				#instanceVariables : OrderedCollection [ ],
+				#baseClass : @8
+			},
+			#comment : RGCommentDefinition {
+				#annotations : IdentityDictionary {
+					#isMeta : false,
+					#className : #LwHomeSection
+				},
+				#parent : @8,
+				#content : ''
+			},
+			#classVariables : OrderedCollection [ ],
+			#package : RGPackageDefinition {
+				#name : #LifewareHr,
+				#definedClasses : IdentityDictionary { },
+				#definedMethods : IdentityDictionary { },
+				#extensionMethods : IdentityDictionary { }
+			},
+			#packageTag : #Uncategorized,
+			#sharedPools : OrderedCollection [ ]
+		},
+		#protocol : #accessing
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.009655+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '34' ],
+		#self : OmReference [ '35' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : false,
+				#className : #LwHomeSection
+			},
+			#name : #'addLwExerciseWelcomePageTo:',
+			#protocol : #accessing,
+			#sourceCode : 'addLwExerciseWelcomePageTo: aCardsContainer\r\taCardsContainer\r\t\taddChild: (self\r\t\t\t\tnewLepiterPageCardForPageNamed: \'Welcome !\'\r\t\t\t\twithTitle: \'Lifeware programming exercise\'\r\t\t\t\tandDescription: \'Open the programming exercise\')',
+			#stamp : '',
+			#package : #LifewareHr
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.049098+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '35' ],
+		#self : OmReference [ '36' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : false,
+				#className : #LwHomeSection
+			},
+			#name : #'addPleaseWaitMessageTo:',
+			#protocol : #accessing,
+			#sourceCode : 'addPleaseWaitMessageTo: aCardsContainer\r\taCardsContainer\r\t\taddChild: (self\r\t\t\t\tnewHeaderCardWithTitle: \'Loading... Please wait\'\r\t\t\t\tdescription: \'Loading... Please wait\'\r\t\t\t\tsize: 200 @ 150\r\t\t\t\tcontent: (BrLabel new\r\t\t\t\t\t\ttext: \'Loading... Please wait\';\r\t\t\t\t\t\taptitude: BrGlamorousLabelAptitude new bold;\r\t\t\t\t\t\tpadding: (BlInsets all: 20)) asScalableElement\r\t\t\t\taction: [ :card |  ])',
+			#stamp : '',
+			#package : #LifewareHr
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.05133+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '36' ],
+		#self : OmReference [ '37' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : false,
+				#className : #LwHomeSection
+			},
+			#name : #create,
+			#protocol : #accessing,
+			#sourceCode : 'create\r\t| sectionContainer cardsContainer |\r\tsectionContainer := self newSectionContainer.\r\tsectionContainer addChild: (self newSectionTitle: \'Lifeware\').\r\tcardsContainer := self newCardsContainer.\r\tLwStartup lepiterHasLoaded\r\t\tifTrue: [ self addLwExerciseWelcomePageTo: cardsContainer ]\r\t\tifFalse: [ self addPleaseWaitMessageTo: cardsContainer ].\r\r\tsectionContainer addChild: cardsContainer.\r\t^ sectionContainer',
+			#stamp : '',
+			#package : #LifewareHr
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.052459+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '37' ],
+		#self : OmReference [ '38' ]
+	},
+	#content : EpProtocolAddition {
+		#behavior : RGClassDefinition {
+			#annotations : IdentityDictionary {
+				#superclassName : #Object,
+				#definitionSource : 'Object << #BlElement\r\ttraits: {TBlTransformable + TBlEventTarget + TBlDebug};\r\tslots: {\r\t\t\t #spaceReference .\r\t\t\t #parent .\r\t\t\t #children .\r\t\t\t #bounds .\r\t\t\t #measuredBounds .\r\t\t\t #boundsCache .\r\t\t\t #eventDispatcher .\r\t\t\t #constraints .\r\t\t\t #layout .\r\t\t\t #transformation .\r\t\t\t #taskQueue .\r\t\t\t #errorHandler .\r\t\t\t #userData .\r\t\t\t #visuals .\r\t\t\t #flags .\r\t\t\t #theme };\r\ttag: \'Core\';\r\tpackage: \'Bloc\'',
+				#traitCompositionSource : 'TBlTransformable + TBlEventTarget + TBlDebug'
+			},
+			#name : #BlElement,
+			#methods : IdentityDictionary { },
+			#protocols : Set [ ],
+			#instanceVariables : OrderedCollection [
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #BlElement
+					},
+					#name : #spaceReference,
+					#parent : @8
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #BlElement
+					},
+					#name : #parent,
+					#parent : @8
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #BlElement
+					},
+					#name : #children,
+					#parent : @8
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #BlElement
+					},
+					#name : #bounds,
+					#parent : @8
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #BlElement
+					},
+					#name : #measuredBounds,
+					#parent : @8
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #BlElement
+					},
+					#name : #boundsCache,
+					#parent : @8
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #BlElement
+					},
+					#name : #eventDispatcher,
+					#parent : @8
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #BlElement
+					},
+					#name : #constraints,
+					#parent : @8
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #BlElement
+					},
+					#name : #layout,
+					#parent : @8
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #BlElement
+					},
+					#name : #transformation,
+					#parent : @8
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #BlElement
+					},
+					#name : #taskQueue,
+					#parent : @8
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #BlElement
+					},
+					#name : #errorHandler,
+					#parent : @8
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #BlElement
+					},
+					#name : #userData,
+					#parent : @8
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #BlElement
+					},
+					#name : #visuals,
+					#parent : @8
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #BlElement
+					},
+					#name : #flags,
+					#parent : @8
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #BlElement
+					},
+					#name : #theme,
+					#parent : @8
+				}
+			],
+			#metaClass : RGMetaclassDefinition {
+				#annotations : IdentityDictionary {
+					#definitionSource : 'Object class << BlElement class\r\ttraits: {TBlTransformable classTrait + TBlEventTarget classTrait + TBlDebug classTrait}',
+					#traitCompositionSource : 'TBlTransformable classTrait + TBlEventTarget classTrait + TBlDebug classTrait'
+				},
+				#name : #'BlElement class',
+				#methods : IdentityDictionary { },
+				#protocols : Set [ ],
+				#instanceVariables : OrderedCollection [ ],
+				#baseClass : @8
+			},
+			#comment : RGCommentDefinition {
+				#annotations : IdentityDictionary {
+					#isMeta : false,
+					#className : #BlElement
+				},
+				#parent : @8,
+				#content : '# Welcome to Bloc\rI am the root class of all visual elements in Bloc and can be composed out of other elements that we will refer to as `children`. \r## Visual properties\rBeing a root class and a core element, I let users configure a few essential visual properties such as background, border, opacity, size and a few more. Let\'s go through each of them.\r### Background\r{{gtClass:BlBackground}}describes how an element should be filled, e.g. its background.\r{{gtClass:BlBackgroundExamples}} gives a detailed insight in the world of bloc backgrounds.\r### Border\r{{gtClass:BlBorder}} is a visual property that defines how the outline of the element should be rendered. It also influences `stroked bounds` of the element.\r{{gtClass:BlBorderExamples}} provides more detailed information about a border.\r### Opacity\rOpacity defines how transparent an element is. It does not influence event propagation.\r{{gtClass:BlOpacityExamples}} shows in details how opacity affects the element.\r## Composition\rTo be in-line with Bloc design, we prefer composition over inheritance. Thus it is better to have tiny bloc elements - each with a small and simple API and clear responsibilities - that can later be composed into a more sophisticated graphical scene. In this paragraph we will learn the basic composition aspects and corresponding API.\r\rThe composition relation between parent and children is 1:N meaning that an element can have at most one parent. Therefore by design it is only possible to add an element to just one other element. Trying to add an element that is already a child to some other element results in {{gtClass:BlAlreadyAddedAsChildError}} \r\rBloc elements provide a set of methods to add and remove children.\r### Adding children\rThere are four ways to add some given element as a direct child to another element.\r\rThe most commonly used way to add a child is to use {{gtMethod:BlElement>>#addChild:}} which adds a given element as the last child in the collection of children.\r```\r| parent child |\rparent := BlElement new size: 100@100; background: Color veryVeryLightGray.\rchild := BlElement new size: 50@50; background: Color red lighter.\rparent addChild: child\r```\r\rUsers may also choose to add an element as the first child, for that purpose Bloc provides {{gtMethod:BlElement>>#addChildFirst:}}.\r## Geometry and bounds\rEvery element is responsible for drawing itself. At the same time, every element has a {{gtClass:BlElementGeometry}} that defines the bounds and the clipping. There are many types of geometry available:\r```\rBlElementGeometry allSubclasses\r```\r\rSee {{gtClass:BlGeometryVisualAndLayoutBoundsExamples}} for concrete details.\r## Layout\rThere are many built-in {{gtClass:BlLayout}} strategies available, or you can create your own.\r## Tutorial\rYou can learn Bloc following a memory game tutorial: [00-memory-game.pillar](fileLocator://gtResource/feenkcom/Bloc/doc/tutorial-memory-game/00-memory-game.pillar).\r',
+				#stamp : ''
+			},
+			#classVariables : OrderedCollection [ ],
+			#package : RGPackageDefinition {
+				#name : #Bloc,
+				#definedClasses : IdentityDictionary { },
+				#definedMethods : IdentityDictionary { },
+				#extensionMethods : IdentityDictionary { }
+			},
+			#packageTag : #Core,
+			#sharedPools : OrderedCollection [ ]
+		},
+		#protocol : #'*LifewareHr'
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.05567+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '38' ],
+		#self : OmReference [ '39' ]
+	},
+	#content : EpMethodModification {
+		#oldMethod : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : false,
+				#className : #BlElement
+			},
+			#name : #attachSpace,
+			#protocol : #'api - space',
+			#sourceCode : 'attachSpace\t\t\r\tspaceReference := spaceReference asAttachedSpaceReference.\r\t\r\t"It is possible that an element requested focus while being temporarily\r\tdetached from the space. We have to requestFocus again, otherwise the focus\r\trequest will never reach the space.\r\t(https://github.com/feenkcom/gtoolkit/issues/1457)"\r\tself isFocused\r\t\tifTrue: [ self requestFocus: self ]\r\t\tifFalse: [\r\t\t\tself space focusOwner == self\r\t\t\t\tifTrue: [ self loseFocus: self ] ].\r\r\tself taskQueue isEmpty\r\t\tifFalse: [ self space enqueueTasksFrom: self taskQueue ].\r\r\t"It is possible that an element requested itself to repaint while\r\tbeing temporarily detached from the space. If we do not resume\r\tpropagation of the repainting request, elements wanting a composition layer\r\twill not be repainted (https://github.com/feenkcom/gtoolkit/issues/1459)"\r\tself needsPaint\r\t\tifTrue: [ self invalidate ].\r\r\tself needsStyle\r\t\tifTrue: [ self requestStyle ].\r\r\tself needsPropertiesComputationAfterAttachingSpace\r\t\tifTrue: [ self requestPropertiesComputation ]',
+			#stamp : '',
+			#package : #LifewareHr
+		},
+		#newMethod : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : false,
+				#className : #BlElement
+			},
+			#name : #attachSpace,
+			#protocol : #'*LifewareHr',
+			#sourceCode : 'attachSpace\t\t\r\tspaceReference := spaceReference asAttachedSpaceReference.\r\t\r\t"It is possible that an element requested focus while being temporarily\r\tdetached from the space. We have to requestFocus again, otherwise the focus\r\trequest will never reach the space.\r\t(https://github.com/feenkcom/gtoolkit/issues/1457)"\r\tself isFocused\r\t\tifTrue: [ self requestFocus: self ]\r\t\tifFalse: [\r\t\t\tself space focusOwner == self\r\t\t\t\tifTrue: [ self loseFocus: self ] ].\r\r\tself taskQueue isEmpty\r\t\tifFalse: [ self space enqueueTasksFrom: self taskQueue ].\r\r\t"It is possible that an element requested itself to repaint while\r\tbeing temporarily detached from the space. If we do not resume\r\tpropagation of the repainting request, elements wanting a composition layer\r\twill not be repainted (https://github.com/feenkcom/gtoolkit/issues/1459)"\r\tself needsPaint\r\t\tifTrue: [ self invalidate ].\r\r\tself needsStyle\r\t\tifTrue: [ self requestStyle ].\r\r\tself needsPropertiesComputationAfterAttachingSpace\r\t\tifTrue: [ self requestPropertiesComputation ]',
+			#stamp : '',
+			#package : #LifewareHr
+		},
+		#classPackageName : #Bloc
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.058616+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '39' ],
+		#self : OmReference [ '40' ]
+	},
+	#content : EpMethodModification {
+		#oldMethod : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : false,
+				#className : #BlElement
+			},
+			#name : #attachSpace,
+			#protocol : #'api - space',
+			#sourceCode : 'attachSpace\r\tspaceReference := spaceReference asAttachedSpaceReference.\t"It is possible that an element requested focus while being temporarily\r\tdetached from the space. We have to requestFocus again, otherwise the focus\r\trequest will never reach the space.\r\t(https://github.com/feenkcom/gtoolkit/issues/1457)"\r\tself isFocused\r\t\tifTrue: [ self requestFocus: self ]\r\t\tifFalse: [ self space\r\t\t\t\tifNotNil: [ :space | space focusOwner == self ifTrue: [ self loseFocus: self ] ] ].\r\r\tself taskQueue isEmpty ifFalse: [ self space enqueueTasksFrom: self taskQueue ].\t"It is possible that an element requested itself to repaint while\r\tbeing temporarily detached from the space. If we do not resume\r\tpropagation of the repainting request, elements wanting a composition layer\r\twill not be repainted (https://github.com/feenkcom/gtoolkit/issues/1459)"\r\tself needsPaint ifTrue: [ self invalidate ].\r\r\tself needsStyle ifTrue: [ self requestStyle ].\r\r\tself needsPropertiesComputationAfterAttachingSpace\r\t\tifTrue: [ self requestPropertiesComputation ]',
+			#stamp : '',
+			#package : #LifewareHr
+		},
+		#newMethod : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : false,
+				#className : #BlElement
+			},
+			#name : #attachSpace,
+			#protocol : #'*LifewareHr',
+			#sourceCode : 'attachSpace\r\tspaceReference := spaceReference asAttachedSpaceReference.\t"It is possible that an element requested focus while being temporarily\r\tdetached from the space. We have to requestFocus again, otherwise the focus\r\trequest will never reach the space.\r\t(https://github.com/feenkcom/gtoolkit/issues/1457)"\r\tself isFocused\r\t\tifTrue: [ self requestFocus: self ]\r\t\tifFalse: [ self space\r\t\t\t\tifNotNil: [ :space | space focusOwner == self ifTrue: [ self loseFocus: self ] ] ].\r\r\tself taskQueue isEmpty ifFalse: [ self space enqueueTasksFrom: self taskQueue ].\t"It is possible that an element requested itself to repaint while\r\tbeing temporarily detached from the space. If we do not resume\r\tpropagation of the repainting request, elements wanting a composition layer\r\twill not be repainted (https://github.com/feenkcom/gtoolkit/issues/1459)"\r\tself needsPaint ifTrue: [ self invalidate ].\r\r\tself needsStyle ifTrue: [ self requestStyle ].\r\r\tself needsPropertiesComputationAfterAttachingSpace\r\t\tifTrue: [ self requestPropertiesComputation ]',
+			#stamp : '',
+			#package : #LifewareHr
+		},
+		#classPackageName : #Bloc
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.060776+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '40' ],
+		#self : OmReference [ '41' ]
+	},
+	#content : EpMethodModification {
+		#oldMethod : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : false,
+				#className : #BlElement
+			},
+			#name : #attachSpace,
+			#protocol : #'*LifewareHr',
+			#sourceCode : 'attachSpace\t\t\r\tspaceReference := spaceReference asAttachedSpaceReference.\r\t\r\t"It is possible that an element requested focus while being temporarily\r\tdetached from the space. We have to requestFocus again, otherwise the focus\r\trequest will never reach the space.\r\t(https://github.com/feenkcom/gtoolkit/issues/1457)"\r\tself isFocused\r\t\tifTrue: [ self requestFocus: self ]\r\t\tifFalse: [\r\t\t\tself space focusOwner == self\r\t\t\t\tifTrue: [ self loseFocus: self ] ].\r\r\tself taskQueue isEmpty\r\t\tifFalse: [ self space enqueueTasksFrom: self taskQueue ].\r\r\t"It is possible that an element requested itself to repaint while\r\tbeing temporarily detached from the space. If we do not resume\r\tpropagation of the repainting request, elements wanting a composition layer\r\twill not be repainted (https://github.com/feenkcom/gtoolkit/issues/1459)"\r\tself needsPaint\r\t\tifTrue: [ self invalidate ].\r\r\tself needsStyle\r\t\tifTrue: [ self requestStyle ].\r\r\tself needsPropertiesComputationAfterAttachingSpace\r\t\tifTrue: [ self requestPropertiesComputation ]',
+			#stamp : '',
+			#package : #LifewareHr
+		},
+		#newMethod : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : false,
+				#className : #BlElement
+			},
+			#name : #attachSpace,
+			#protocol : #'*LifewareHr',
+			#sourceCode : 'attachSpace\r\tspaceReference := spaceReference asAttachedSpaceReference.\t"It is possible that an element requested focus while being temporarily\r\tdetached from the space. We have to requestFocus again, otherwise the focus\r\trequest will never reach the space.\r\t(https://github.com/feenkcom/gtoolkit/issues/1457)"\r\tself isFocused\r\t\tifTrue: [ self requestFocus: self ]\r\t\tifFalse: [ self space\r\t\t\t\tifNotNil: [ :space | space focusOwner == self ifTrue: [ self loseFocus: self ] ] ].\r\r\tself taskQueue isEmpty ifFalse: [ self space enqueueTasksFrom: self taskQueue ].\t"It is possible that an element requested itself to repaint while\r\tbeing temporarily detached from the space. If we do not resume\r\tpropagation of the repainting request, elements wanting a composition layer\r\twill not be repainted (https://github.com/feenkcom/gtoolkit/issues/1459)"\r\tself needsPaint ifTrue: [ self invalidate ].\r\r\tself needsStyle ifTrue: [ self requestStyle ].\r\r\tself needsPropertiesComputationAfterAttachingSpace\r\t\tifTrue: [ self requestPropertiesComputation ]',
+			#stamp : '',
+			#package : #LifewareHr
+		},
+		#classPackageName : #Bloc
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.061391+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '41' ],
+		#self : OmReference [ '42' ]
+	},
+	#content : EpProtocolAddition {
+		#behavior : RGMetaclassDefinition {
+			#annotations : IdentityDictionary {
+				#definitionSource : 'Object class << LifewareProgrammingExerciseSubmitter class\r\tslots: {}',
+				#traitCompositionSource : '{}'
+			},
+			#name : #'LifewareProgrammingExerciseSubmitter class',
+			#methods : IdentityDictionary { },
+			#protocols : Set [ ],
+			#instanceVariables : OrderedCollection [ ],
+			#baseClass : RGClassDefinition {
+				#annotations : IdentityDictionary {
+					#superclassName : #Object,
+					#definitionSource : 'Object << #LifewareProgrammingExerciseSubmitter\r\tslots: {};\r\tpackage: \'LifewareHr\'',
+					#traitCompositionSource : '{}'
+				},
+				#name : #LifewareProgrammingExerciseSubmitter,
+				#methods : IdentityDictionary { },
+				#protocols : Set [ ],
+				#instanceVariables : OrderedCollection [ ],
+				#metaClass : @8,
+				#comment : RGCommentDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #LifewareProgrammingExerciseSubmitter
+					},
+					#parent : @13,
+					#content : ''
+				},
+				#classVariables : OrderedCollection [ ],
+				#package : RGPackageDefinition {
+					#name : #LifewareHr,
+					#definedClasses : IdentityDictionary { },
+					#definedMethods : IdentityDictionary { },
+					#extensionMethods : IdentityDictionary { }
+				},
+				#packageTag : #Uncategorized,
+				#sharedPools : OrderedCollection [ ]
+			}
+		},
+		#protocol : #accessing
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.063695+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '42' ],
+		#self : OmReference [ '43' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : true,
+				#className : #'LifewareProgrammingExerciseSubmitter class'
+			},
+			#name : #'addChangedClassesIntoZip:',
+			#protocol : #accessing,
+			#sourceCode : 'addChangedClassesIntoZip: zip\r\tself changedClasses\r\t\tdo: [ :each | \r\t\t\t| stream |\r\t\t\tstream := (String new: 1000) writeStream.\r\t\t\teach fileOutOnStream: stream.\r\t\t\tzip addString: stream contents asByteArray as: each name , \'.st\' ]',
+			#stamp : '',
+			#package : #LifewareHr
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.066221+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '43' ],
+		#self : OmReference [ '44' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : true,
+				#className : #'LifewareProgrammingExerciseSubmitter class'
+			},
+			#name : #'addChangedPackagesIntoZip:',
+			#protocol : #accessing,
+			#sourceCode : 'addChangedPackagesIntoZip: zip\r\tself changedPackages\r\t\tdo: [ :each | \r\t\t\t| stream |\r\t\t\tstream := (String new: 1000) writeStream.\r\t\t\teach fileOutOnStream: stream.\r\t\t\tzip addString: stream contents asByteArray as: each name , \'.st\' ]',
+			#stamp : '',
+			#package : #LifewareHr
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.068692+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '44' ],
+		#self : OmReference [ '45' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : true,
+				#className : #'LifewareProgrammingExerciseSubmitter class'
+			},
+			#name : #'addDebugInfosIntoZip:',
+			#protocol : #accessing,
+			#sourceCode : 'addDebugInfosIntoZip: zip\r\tzip addString: self infoJson asByteArray as: \'debugInfo.json\'',
+			#stamp : '',
+			#package : #LifewareHr
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.071118+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '45' ],
+		#self : OmReference [ '46' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : true,
+				#className : #'LifewareProgrammingExerciseSubmitter class'
+			},
+			#name : #'addOmbuSessionsFilesIntoZip:',
+			#protocol : #accessing,
+			#sourceCode : 'addOmbuSessionsFilesIntoZip: zip\r\tself ombuSessionsDirectory allFiles\r\t\tdo: [ :eachFile | zip addString: eachFile contents asByteArray as: eachFile name ]',
+			#stamp : '',
+			#package : #LifewareHr
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.073684+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '46' ],
+		#self : OmReference [ '47' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : true,
+				#className : #'LifewareProgrammingExerciseSubmitter class'
+			},
+			#name : #basicFileoutSolutionZip,
+			#protocol : #accessing,
+			#sourceCode : 'basicFileoutSolutionZip\r\t| file |\r\tfile := self exerciseZipPath.\r\tfile exists ifTrue: [ file delete ].\r\tfile createFile.\r\tfile\r\t\tbinaryWriteStreamDo: [ :st | \r\t\t\t| s |\r\t\t\ts := WriteStream on: ByteArray new.\r\t\t\tself solutionZip writeTo: s.\r\t\t\tst nextPutAll: s contents asWideString ]',
+			#stamp : '',
+			#package : #LifewareHr
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.076367+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '47' ],
+		#self : OmReference [ '48' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : true,
+				#className : #'LifewareProgrammingExerciseSubmitter class'
+			},
+			#name : #browseCarRentalTest,
+			#protocol : #accessing,
+			#sourceCode : 'browseCarRentalTest\r\t| classToBrowse |\r\tclassToBrowse := Smalltalk globals at: #CarRentalTest ifAbsent: [ nil ].\r\tclassToBrowse\r\t\tifNil: [ self\r\t\t\t\terror: \'No class named CarRentalTest, did the import fail? Or did the candidate rename the class?\' ]\r\t\tifNotNil: [ classToBrowse gtBrowse ]',
+			#stamp : '',
+			#package : #LifewareHr
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.117191+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '48' ],
+		#self : OmReference [ '49' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : true,
+				#className : #'LifewareProgrammingExerciseSubmitter class'
+			},
+			#name : #browseExerciceFolder,
+			#protocol : #accessing,
+			#sourceCode : 'browseExerciceFolder\r\tWebBrowser\r\t\topenOn: self exerciseZipPath absolutePath asFileReference parent fullName',
+			#stamp : '',
+			#package : #LifewareHr
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.119852+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '49' ],
+		#self : OmReference [ '50' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : true,
+				#className : #'LifewareProgrammingExerciseSubmitter class'
+			},
+			#name : #changedClasses,
+			#protocol : #accessing,
+			#sourceCode : 'changedClasses\r\t^ (self changedClassesNames collect: [ :each | each asClassIfAbsent: [ nil ] ])\r\t\treject: [ :each | each isNil ]',
+			#stamp : '',
+			#package : #LifewareHr
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.122356+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '50' ],
+		#self : OmReference [ '51' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : true,
+				#className : #'LifewareProgrammingExerciseSubmitter class'
+			},
+			#name : #changedClassesNames,
+			#protocol : #accessing,
+			#sourceCode : 'changedClassesNames\r\t^ (self epiceaLog classHistories items\r\t\tcollect: [ :each | each targetClassName ]) reject: [ :each | each isNil ]',
+			#stamp : '',
+			#package : #LifewareHr
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.12482+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '51' ],
+		#self : OmReference [ '52' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : true,
+				#className : #'LifewareProgrammingExerciseSubmitter class'
+			},
+			#name : #changedPackageNames,
+			#protocol : #accessing,
+			#sourceCode : 'changedPackageNames\r\t^ (self epiceaLog packageHistories items\r\t\tcollect: [ :each | each targetPackageName ]) reject: [ :each | each isNil ]',
+			#stamp : '',
+			#package : #LifewareHr
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.127171+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '52' ],
+		#self : OmReference [ '53' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : true,
+				#className : #'LifewareProgrammingExerciseSubmitter class'
+			},
+			#name : #changedPackages,
+			#protocol : #accessing,
+			#sourceCode : 'changedPackages\r\t^ (self changedPackageNames\r\t\tcollect: [ :each | RPackageOrganizer default packageNamed: each asSymbol ifAbsent: [ nil ] ])\r\t\treject: [ :each | each isNil ]',
+			#stamp : '',
+			#package : #LifewareHr
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.129487+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '53' ],
+		#self : OmReference [ '54' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : true,
+				#className : #'LifewareProgrammingExerciseSubmitter class'
+			},
+			#name : #epiceaLog,
+			#protocol : #accessing,
+			#sourceCode : 'epiceaLog\r\t^ GtEpiceaCompositeLog forAllInStore: self ombuSessionsDirectory',
+			#stamp : '',
+			#package : #LifewareHr
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.131868+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '54' ],
+		#self : OmReference [ '55' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : true,
+				#className : #'LifewareProgrammingExerciseSubmitter class'
+			},
+			#name : #exerciseZipPath,
+			#protocol : #accessing,
+			#sourceCode : 'exerciseZipPath\r\t^ FileLocator imageDirectory / \'exercise-solution.zip\'',
+			#stamp : '',
+			#package : #LifewareHr
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.134205+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '55' ],
+		#self : OmReference [ '56' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : true,
+				#className : #'LifewareProgrammingExerciseSubmitter class'
+			},
+			#name : #fileoutSolutionZip,
+			#protocol : #accessing,
+			#sourceCode : 'fileoutSolutionZip\r\tself fileoutSolutionZipCheckingZipValidity',
+			#stamp : '',
+			#package : #LifewareHr
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.136818+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '56' ],
+		#self : OmReference [ '57' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : true,
+				#className : #'LifewareProgrammingExerciseSubmitter class'
+			},
+			#name : #fileoutSolutionZipCheckingZipValidity,
+			#protocol : #accessing,
+			#sourceCode : 'fileoutSolutionZipCheckingZipValidity\r\tself basicFileoutSolutionZip.\r\tself submittedSolutionZipFromDiskIsValid\r\t\tifFalse: [ self basicFileoutSolutionZip ].\r\tself submittedSolutionZipFromDiskIsValid\r\t\tifFalse: [ self\r\t\t\t\terror: \'There seems to be an issue when exporting your solution, please contact us for support\' ]',
+			#stamp : '',
+			#package : #LifewareHr
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.139376+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '57' ],
+		#self : OmReference [ '58' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : true,
+				#className : #'LifewareProgrammingExerciseSubmitter class'
+			},
+			#name : #imageInfoDictionary,
+			#protocol : #accessing,
+			#sourceCode : 'imageInfoDictionary\r\t^ Dictionary new\r\t\tat: \'gtVersion\' put: GtImage instance version versionString;\r\t\tat: \'pharoVersion\' put: SystemVersion current asString;\r\t\tat: \'loadedGitRepositories\'\r\t\t\tput: (Dictionary\r\t\t\t\t\tnewFrom: (IceRepository repositories\r\t\t\t\t\t\t\tcollect: [ :eachRepo | eachRepo name -> eachRepo workingCopy referenceCommit gitRef ]));\r\t\tyourself',
+			#stamp : '',
+			#package : #LifewareHr
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.179986+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '58' ],
+		#self : OmReference [ '59' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : true,
+				#className : #'LifewareProgrammingExerciseSubmitter class'
+			},
+			#name : #'importSourceCodeFromZipMember:',
+			#protocol : #accessing,
+			#sourceCode : 'importSourceCodeFromZipMember: each\r\t^ ChangeSet\r\t\tnewChangesFromStream: (self readStreamFromZipMember: each)\r\t\tnamed: each localFileName',
+			#stamp : '',
+			#package : #LifewareHr
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.182882+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '59' ],
+		#self : OmReference [ '60' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : true,
+				#className : #'LifewareProgrammingExerciseSubmitter class'
+			},
+			#name : #importSubmittedSolution,
+			#protocol : #accessing,
+			#sourceCode : 'importSubmittedSolution\r\t| zip |\r\tzip := [ self submittedSolutionZipFromDisk ]\r\t\t\ton: Error\r\t\t\tdo: [ self error: \'Could not import solution because ZIP file is invalid\' ].\r\tself importSumbittedSolutionFromZip: zip.\r\tself browseCarRentalTest',
+			#stamp : '',
+			#package : #LifewareHr
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.185276+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '60' ],
+		#self : OmReference [ '61' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : true,
+				#className : #'LifewareProgrammingExerciseSubmitter class'
+			},
+			#name : #'importSumbittedSolutionFromZip:',
+			#protocol : #accessing,
+			#sourceCode : 'importSumbittedSolutionFromZip: zip\r\t(self smalltalkFiloutsFromZip: zip)\r\t\tdo: [ :each | self importSourceCodeFromZipMember: each ]',
+			#stamp : '',
+			#package : #LifewareHr
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.187766+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '61' ],
+		#self : OmReference [ '62' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : true,
+				#className : #'LifewareProgrammingExerciseSubmitter class'
+			},
+			#name : #infoDictionary,
+			#protocol : #accessing,
+			#sourceCode : 'infoDictionary\r\t^ Dictionary new\r\t\tat: \'timestamp\' put: DateAndTime now asString;\r\t\tat: \'imageInfo\' put: self imageInfoDictionary;\r\t\tat: \'platformInfo\' put: self platformInfoDictionary;\r\t\tat: \'vmInfo\' put: self vmInfoDictionary;\r\t\tyourself',
+			#stamp : '',
+			#package : #LifewareHr
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.190063+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '62' ],
+		#self : OmReference [ '63' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : true,
+				#className : #'LifewareProgrammingExerciseSubmitter class'
+			},
+			#name : #infoJson,
+			#protocol : #accessing,
+			#sourceCode : 'infoJson\r\t^ STONJSON toStringPretty: self infoDictionary',
+			#stamp : '',
+			#package : #LifewareHr
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.192355+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '63' ],
+		#self : OmReference [ '64' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : true,
+				#className : #'LifewareProgrammingExerciseSubmitter class'
+			},
+			#name : #ombuSessionsDirectory,
+			#protocol : #accessing,
+			#sourceCode : 'ombuSessionsDirectory\r\t^ EpMonitor current sessionStore baseLocator',
+			#stamp : '',
+			#package : #LifewareHr
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.194885+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '64' ],
+		#self : OmReference [ '65' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : true,
+				#className : #'LifewareProgrammingExerciseSubmitter class'
+			},
+			#name : #platformInfoDictionary,
+			#protocol : #accessing,
+			#sourceCode : 'platformInfoDictionary\r\t^ Dictionary new\r\t\tat: \'is32bit\' put: Smalltalk vm is32bit;\r\t\tat: \'is64bit\' put: Smalltalk vm is64bit;\r\t\tat: \'operatingSystemName\' put: Smalltalk vm operatingSystemName;\r\t\tat: \'architectureName\' put: Smalltalk vm architectureName;\r\t\tat: \'osVersion\' put: (Smalltalk vm getSystemAttribute: 1002);\r\t\tat: \'windowSystemName\' put: (Smalltalk vm getSystemAttribute: 1005);\r\t\tat: \'windowHardwareDetails\' put: (Smalltalk vm getSystemAttribute: 10001);\r\t\tat: \'windowOperatingSystemDetails\'\r\t\t\tput: (Smalltalk vm getSystemAttribute: 10002);\r\t\tat: \'windowGraphicsDetails\' put: (Smalltalk vm getSystemAttribute: 10003);\r\t\tyourself',
+			#stamp : '',
+			#package : #LifewareHr
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.197502+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '65' ],
+		#self : OmReference [ '66' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : true,
+				#className : #'LifewareProgrammingExerciseSubmitter class'
+			},
+			#name : #'readStreamFromZipMember:',
+			#protocol : #accessing,
+			#sourceCode : 'readStreamFromZipMember: each\r\t| stream |\r\tstream := [ [ each contentStreamFromEncoding: \'utf8\' ]\r\t\t\ton: ZnInvalidUTF8\r\t\t\tdo: [ each contentStreamFromEncoding: \'utf32\' ] ]\r\t\t\ton: Error\r\t\t\tdo: [ each contentStreamFromEncoding: \'iso88591\' ].\r\t^ stream',
+			#stamp : '',
+			#package : #LifewareHr
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.199889+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '66' ],
+		#self : OmReference [ '67' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : true,
+				#className : #'LifewareProgrammingExerciseSubmitter class'
+			},
+			#name : #'smalltalkFiloutsFromZip:',
+			#protocol : #accessing,
+			#sourceCode : 'smalltalkFiloutsFromZip: zip\r\t^ zip members select: [ :each | (each localFileName last: 3) = \'.st\' ]',
+			#stamp : '',
+			#package : #LifewareHr
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.202202+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '67' ],
+		#self : OmReference [ '68' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : true,
+				#className : #'LifewareProgrammingExerciseSubmitter class'
+			},
+			#name : #solutionZip,
+			#protocol : #accessing,
+			#sourceCode : 'solutionZip\r\t| zip |\r\tzip := ZipArchive new.\r\tself addChangedClassesIntoZip: zip.\r\tself addDebugInfosIntoZip: zip.\r\tself addOmbuSessionsFilesIntoZip: zip.\r\t^ zip',
+			#stamp : '',
+			#package : #LifewareHr
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.242769+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '68' ],
+		#self : OmReference [ '69' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : true,
+				#className : #'LifewareProgrammingExerciseSubmitter class'
+			},
+			#name : #submittedSolutionZipFromDisk,
+			#protocol : #accessing,
+			#sourceCode : 'submittedSolutionZipFromDisk\r\t| zip |\r\tzip := ZipArchive new.\r\tzip readFrom: self exerciseZipPath.\r\t^ zip',
+			#stamp : '',
+			#package : #LifewareHr
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.245907+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '69' ],
+		#self : OmReference [ '70' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : true,
+				#className : #'LifewareProgrammingExerciseSubmitter class'
+			},
+			#name : #submittedSolutionZipFromDiskIsValid,
+			#protocol : #accessing,
+			#sourceCode : 'submittedSolutionZipFromDiskIsValid\r\t[ self submittedSolutionZipFromDisk ] on: Error do: [ ^ false ].\r\t^ true',
+			#stamp : '',
+			#package : #LifewareHr
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.248662+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '70' ],
+		#self : OmReference [ '71' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : true,
+				#className : #'LifewareProgrammingExerciseSubmitter class'
+			},
+			#name : #vmInfoDictionary,
+			#protocol : #accessing,
+			#sourceCode : 'vmInfoDictionary\r\t^ Dictionary new\r\t\tat: \'vmInterpreter\' put: Smalltalk vm interpreterClass;\r\t\tat: \'vmCogit\'\r\t\t\tput: (Smalltalk vm isRunningCogit\r\t\t\t\t\tifTrue: [ Smalltalk vm cogitClass ]\r\t\t\t\t\tifFalse: [ nil ]);\r\t\tat: \'vmInterpreterSourceVersion\' put: Smalltalk vm interpreterSourceVersion;\r\t\tyourself',
+			#stamp : '',
+			#package : #LifewareHr
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.249366+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '71' ],
+		#self : OmReference [ '72' ]
+	},
+	#content : EpProtocolAddition {
+		#behavior : RGMetaclassDefinition {
+			#annotations : IdentityDictionary {
+				#definitionSource : 'Object class << LwStartup class\r\tslots: { #firstStart . #lepiterHasLoaded }',
+				#traitCompositionSource : '{}'
+			},
+			#name : #'LwStartup class',
+			#methods : IdentityDictionary { },
+			#protocols : Set [ ],
+			#instanceVariables : OrderedCollection [
+				RGClassInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : true,
+						#className : #'LwStartup class'
+					},
+					#name : #firstStart,
+					#parent : @8
+				},
+				RGClassInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : true,
+						#className : #'LwStartup class'
+					},
+					#name : #lepiterHasLoaded,
+					#parent : @8
+				}
+			],
+			#baseClass : RGClassDefinition {
+				#annotations : IdentityDictionary {
+					#superclassName : #Object,
+					#definitionSource : 'Object << #LwStartup\r\tslots: {};\r\tpackage: \'LifewareHr\'',
+					#traitCompositionSource : '{}'
+				},
+				#name : #LwStartup,
+				#methods : IdentityDictionary { },
+				#protocols : Set [ ],
+				#instanceVariables : OrderedCollection [ ],
+				#metaClass : @8,
+				#comment : RGCommentDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #LwStartup
+					},
+					#parent : @17,
+					#content : ''
+				},
+				#classVariables : OrderedCollection [ ],
+				#package : RGPackageDefinition {
+					#name : #LifewareHr,
+					#definedClasses : IdentityDictionary { },
+					#definedMethods : IdentityDictionary { },
+					#extensionMethods : IdentityDictionary { }
+				},
+				#packageTag : #Uncategorized,
+				#sharedPools : OrderedCollection [ ]
+			}
+		},
+		#protocol : #initialization
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.25175+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '72' ],
+		#self : OmReference [ '73' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : true,
+				#className : #'LwStartup class'
+			},
+			#name : #basicPerformStartup,
+			#protocol : #initialization,
+			#sourceCode : 'basicPerformStartup\r\tself ensureWorldIsOpen.\r\tself updateGtHome.\r\t^ firstStart\r\t\tifTrue: [ firstStart := false.\r\t\t\tself openWelcomePage ]',
+			#stamp : '',
+			#package : #LifewareHr
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.254278+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '73' ],
+		#self : OmReference [ '74' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : true,
+				#className : #'LwStartup class'
+			},
+			#name : #closeInvisibleWorlds,
+			#protocol : #initialization,
+			#sourceCode : 'closeInvisibleWorlds\r\t(GtWorld allInstances reject: [ :each | self isVisibleWorld: each ])\r\t\tdo: [ :each | each isOpened ifTrue: [ each close ] ]',
+			#stamp : '',
+			#package : #LifewareHr
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.256747+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '74' ],
+		#self : OmReference [ '75' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : true,
+				#className : #'LwStartup class'
+			},
+			#name : #ensureWorldIsOpen,
+			#protocol : #initialization,
+			#sourceCode : 'ensureWorldIsOpen\r\tself closeInvisibleWorlds.\r\t(GtWorld allInstances anySatisfy: [ :each | self isVisibleWorld: each ])\r\t\tifFalse: [ GtWorld openDefault ]',
+			#stamp : '',
+			#package : #LifewareHr
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.259178+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '75' ],
+		#self : OmReference [ '76' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : true,
+				#className : #'LwStartup class'
+			},
+			#name : #initialize,
+			#protocol : #initialization,
+			#sourceCode : 'initialize\r\tSessionManager default registerUserClassNamed: self name atPriority: 200.\r\tfirstStart := true.\r\tlepiterHasLoaded := false',
+			#stamp : '',
+			#package : #LifewareHr
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.261477+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '76' ],
+		#self : OmReference [ '77' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : true,
+				#className : #'LwStartup class'
+			},
+			#name : #isFirstStart,
+			#protocol : #initialization,
+			#sourceCode : 'isFirstStart\r\t^ firstStart',
+			#stamp : '',
+			#package : #LifewareHr
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.263814+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '77' ],
+		#self : OmReference [ '78' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : true,
+				#className : #'LwStartup class'
+			},
+			#name : #'isVisibleWorld:',
+			#protocol : #initialization,
+			#sourceCode : 'isVisibleWorld: aGtWorld\r\t^ aGtWorld isOpened and: [ aGtWorld host class = Bloc preferableHostClass ]',
+			#stamp : '',
+			#package : #LifewareHr
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.266055+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '78' ],
+		#self : OmReference [ '79' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : true,
+				#className : #'LwStartup class'
+			},
+			#name : #lepiterHasLoaded,
+			#protocol : #initialization,
+			#sourceCode : 'lepiterHasLoaded\r\t^ lepiterHasLoaded',
+			#stamp : '',
+			#package : #LifewareHr
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.268653+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '79' ],
+		#self : OmReference [ '80' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : true,
+				#className : #'LwStartup class'
+			},
+			#name : #openWelcomePage,
+			#protocol : #initialization,
+			#sourceCode : 'openWelcomePage\r\tGtWorld allInstances\r\t\tdo: [ :es | \r\t\t\tes root\r\t\t\t\tinUIProcessDo: [ GtWorld allInstances\r\t\t\t\t\t\tdo: [ :each | \r\t\t\t\t\t\t\t| pageViewModel page |\r\t\t\t\t\t\t\tpage := (LeDatabasesRegistry uniqueInstance defaultLogicalDatabase\r\t\t\t\t\t\t\t\t\tdatabases\r\t\t\t\t\t\t\t\t\tdetect: [ :db | \r\t\t\t\t\t\t\t\t\t\t(db properties localRoot path segments last: 2)\r\t\t\t\t\t\t\t\t\t\t\t= #(\'programmingExerciseImageSetup\' \'lepiter\') ])\r\t\t\t\t\t\t\t\t\tpageNamed: \'Welcome !\'.\r\t\t\t\t\t\t\tpageViewModel := page asContentUIModel.\r\t\t\t\t\t\t\tGtWorldUtility\r\t\t\t\t\t\t\t\tshowSpaceWithTitle: pageViewModel printPageTabLabel\r\t\t\t\t\t\t\t\ticon: LeIcons lepiterPage\r\t\t\t\t\t\t\t\tinPagerWith: [ pageViewModel asPhlowTool asElementDo: [ :e | e ] ]\r\t\t\t\t\t\t\t\t\t\tasStencil\r\t\t\t\t\t\t\t\tfrom: each ] ] ].\r\tself updateGtHome',
+			#stamp : '',
+			#package : #LifewareHr
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.314164+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '80' ],
+		#self : OmReference [ '81' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : true,
+				#className : #'LwStartup class'
+			},
+			#name : #'startUp:',
+			#protocol : #initialization,
+			#sourceCode : 'startUp: resuming\r\tresuming\r\t\tifTrue: [ lepiterHasLoaded := false.\r\t\t\tself updateGtHome.\r\t\t\t[ lepiterHasLoaded := true.\r\t\t\tself basicPerformStartup ] asAsyncFuture\r\t\t\t\tawait: (AsyncFutureExecutionConfiguration new customGroup: #Lepiter) ]',
+			#stamp : '',
+			#package : #LifewareHr
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.317689+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '81' ],
+		#self : OmReference [ '82' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : true,
+				#className : #'LwStartup class'
+			},
+			#name : #updateGtHome,
+			#protocol : #initialization,
+			#sourceCode : 'updateGtHome\r\tGtWorld allInstances do: [ :aGtWorld |\r\t\taGtWorld root children first home updateWidget ]',
+			#stamp : '',
+			#package : #LifewareHr
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.318504+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '82' ],
+		#self : OmReference [ '83' ]
+	},
+	#content : EpProtocolAddition {
+		#behavior : RGClassDefinition {
+			#annotations : IdentityDictionary {
+				#superclassName : #Object,
+				#definitionSource : 'Object << #Package\r\tslots: { #extensionSelectors . #name . #organizer . #tags };\r\tsharedVariables: { #Properties };\r\ttag: \'Packages\';\r\tpackage: \'Kernel-CodeModel\'',
+				#traitCompositionSource : '{}'
+			},
+			#name : #Package,
+			#methods : IdentityDictionary { },
+			#protocols : Set [ ],
+			#instanceVariables : OrderedCollection [
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #Package
+					},
+					#name : #extensionSelectors,
+					#parent : @8
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #Package
+					},
+					#name : #name,
+					#parent : @8
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #Package
+					},
+					#name : #organizer,
+					#parent : @8
+				},
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #Package
+					},
+					#name : #tags,
+					#parent : @8
+				}
+			],
+			#metaClass : RGMetaclassDefinition {
+				#annotations : IdentityDictionary {
+					#definitionSource : 'Object class << Package class\r\tslots: {}',
+					#traitCompositionSource : '{}'
+				},
+				#name : #'Package class',
+				#methods : IdentityDictionary { },
+				#protocols : Set [ ],
+				#instanceVariables : OrderedCollection [ ],
+				#baseClass : @8
+			},
+			#comment : RGCommentDefinition {
+				#annotations : IdentityDictionary {
+					#isMeta : false,
+					#className : #Package
+				},
+				#parent : @8,
+				#content : 'A RPackage is a new implementation of package.\r\r\rInstance Variables\r\textensionSelectors:\t\tDictionary The list of extension selectors in the package mapped by classes\r\tname:\t\tString is the name of the package\r\tclassTags: Collection is the list of tags in the package\r\torganizer: PackageOrganizer is the organizer in which the package in included\t\t\r\t\rImplementation notes \r====================\rThis class went over 4 internal representations implementation. \r\t- first: \ta list of class + two dictionaries: class * methods\r\tThis was not good since we add to go all the time over the list of classes.\r\t- second: 4 dictionaries class * selectors \r\tThis was not good since we want to have defined classes without methods. \r\t- third: 4 dictionaries + definedClasses\r\tThis was not good because it was way too complex\r\t- Fourth: 1 dictionary + tags including the classes\r\tNow the classes are able to give their defining selectors really fast so there is no need to have the defining selectors. We just save a dictionary with the extended classes and the extension selectors for speed reasons.\r\rOriginally I wanted to avoid to have a defined class list and I wanted to avoid to have to declare the class as defined. But this is not really good since we will want to know if a class definition (without method for example) is defined in a given package\r\rAdding a method does not define the class as a defined package class. This has to be done explictly. The reason for this choice is that a class should register to the packageOrganizer and that I do not want to do it each time a method is added and I do not want to test it each time a method is added. Now this is done only when the class is declared as defined. \rWe could also give the complete freedom to the client to register the class but I thought it was a good compromise. \r\t\r\t\rClassTag are tags that can be associated to classes. They help user organizing their class internal. \rSo that we can have a package infrastructure as follows:\r\tPackage1\r\t\tClassA\r\t\tClassB\r\tin case there is no tags associated to the package\r\tor\r\tPackage2\t\r\t\tTag1\r\t\t\tClassA\r\t\t\tClassB\r\t\tTag2\r\t\t\tClassC\r\t\t\tClassD\r\t\t\tClassE\r\t\t\tClassA\t\t',
+				#stamp : ''
+			},
+			#classVariables : OrderedCollection [
+				RGClassVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #Package
+					},
+					#name : #Properties,
+					#parent : @8
+				}
+			],
+			#package : RGPackageDefinition {
+				#name : #Kernel-CodeModel,
+				#definedClasses : IdentityDictionary { },
+				#definedMethods : IdentityDictionary { },
+				#extensionMethods : IdentityDictionary { }
+			},
+			#packageTag : #Packages,
+			#sharedPools : OrderedCollection [ ]
+		},
+		#protocol : #'*LifewareHr'
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.319933+00:00' ],
+		#trigger : OmReference [ '10' ],
+		#prior : OmReference [ '83' ],
+		#self : OmReference [ '84' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : false,
+				#className : #Package
+			},
+			#name : #'fileOutOnStream:',
+			#protocol : #'*LifewareHr',
+			#sourceCode : 'fileOutOnStream: internalStream\r\tself classTags\r\t\tdo: [ :each | SystemOrganization fileOutCategory: each categoryName on: internalStream ].\r\r\tclassExtensionSelectors\r\t\tkeysAndValuesDo: [ :className :selectors | \r\t\t\tselectors\r\t\t\t\tdo: [ :selector | \r\t\t\t\t\t| extendedClass |\r\t\t\t\t\textendedClass := self class environment classNamed: className.\r\t\t\t\t\textendedClass fileOutMethod: selector on: internalStream ] ].\r\r\tmetaclassExtensionSelectors\r\t\tkeysAndValuesDo: [ :className :selectors | \r\t\t\tselectors\r\t\t\t\tdo: [ :selector | \r\t\t\t\t\t| extendedClass |\r\t\t\t\t\textendedClass := self class environment classNamed: className.\r\t\t\t\t\textendedClass classSide fileOutMethod: selector on: internalStream ] ]',
+			#stamp : '',
+			#package : #LifewareHr
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.35038+00:00' ],
+		#prior : OmReference [ '84' ],
+		#self : OmReference [ '85' ]
+	},
+	#content : EpMonticelloVersionsLoad {
+		#versionNames : OrderedCollection [
+			'LifewareExercise-CompatibleUserName.1790268573'
+		]
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.352071+00:00' ],
+		#trigger : OmReference [ '85' ],
+		#prior : @4,
+		#self : OmReference [ '86' ]
+	},
+	#content : EpPackageAddition {
+		#packageName : #LifewareExercise
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.44468+00:00' ],
+		#trigger : OmReference [ '85' ],
+		#prior : OmReference [ '86' ],
+		#self : OmReference [ '87' ]
+	},
+	#content : EpPackageTagAddition {
+		#packageTagName : #Tests,
+		#packageName : #LifewareExercise
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.44672+00:00' ],
+		#trigger : OmReference [ '85' ],
+		#prior : OmReference [ '87' ],
+		#self : OmReference [ '88' ]
+	},
+	#content : EpClassAddition {
+		#class : RGClassDefinition {
+			#annotations : IdentityDictionary {
+				#superclassName : #TestCase,
+				#definitionSource : 'TestCase << #CarRentalTest\r\tslots: {};\r\ttag: \'Tests\';\r\tpackage: \'LifewareExercise\'',
+				#traitCompositionSource : '{}'
+			},
+			#name : #CarRentalTest,
+			#methods : IdentityDictionary { },
+			#protocols : Set [ ],
+			#instanceVariables : OrderedCollection [ ],
+			#metaClass : RGMetaclassDefinition {
+				#annotations : IdentityDictionary {
+					#definitionSource : 'TestCase class << CarRentalTest class\r\tslots: {}',
+					#traitCompositionSource : '{}'
+				},
+				#name : #'CarRentalTest class',
+				#methods : IdentityDictionary { },
+				#protocols : Set [ ],
+				#instanceVariables : OrderedCollection [ ],
+				#baseClass : @8
+			},
+			#comment : RGCommentDefinition {
+				#annotations : IdentityDictionary {
+					#isMeta : false,
+					#className : #CarRentalTest
+				},
+				#parent : @8,
+				#content : ''
+			},
+			#classVariables : OrderedCollection [ ],
+			#package : RGPackageDefinition {
+				#name : #LifewareExercise,
+				#definedClasses : IdentityDictionary { },
+				#definedMethods : IdentityDictionary { },
+				#extensionMethods : IdentityDictionary { }
+			},
+			#packageTag : #Tests,
+			#sharedPools : OrderedCollection [ ]
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.509485+00:00' ],
+		#trigger : OmReference [ '85' ],
+		#prior : OmReference [ '88' ],
+		#self : OmReference [ '89' ]
+	},
+	#content : EpPackageTagAddition {
+		#packageTagName : #Core,
+		#packageName : #LifewareExercise
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.511219+00:00' ],
+		#trigger : OmReference [ '85' ],
+		#prior : OmReference [ '89' ],
+		#self : OmReference [ '90' ]
+	},
+	#content : EpClassAddition {
+		#class : RGClassDefinition {
+			#annotations : IdentityDictionary {
+				#superclassName : #Object,
+				#definitionSource : 'Object << #Car\r\tslots: { #price };\r\ttag: \'Core\';\r\tpackage: \'LifewareExercise\'',
+				#traitCompositionSource : '{}'
+			},
+			#name : #Car,
+			#methods : IdentityDictionary { },
+			#protocols : Set [ ],
+			#instanceVariables : OrderedCollection [
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #Car
+					},
+					#name : #price,
+					#parent : @8
+				}
+			],
+			#metaClass : RGMetaclassDefinition {
+				#annotations : IdentityDictionary {
+					#definitionSource : 'Object class << Car class\r\tslots: {}',
+					#traitCompositionSource : '{}'
+				},
+				#name : #'Car class',
+				#methods : IdentityDictionary { },
+				#protocols : Set [ ],
+				#instanceVariables : OrderedCollection [ ],
+				#baseClass : @8
+			},
+			#comment : RGCommentDefinition {
+				#annotations : IdentityDictionary {
+					#isMeta : false,
+					#className : #Car
+				},
+				#parent : @8,
+				#content : ''
+			},
+			#classVariables : OrderedCollection [ ],
+			#package : RGPackageDefinition {
+				#name : #LifewareExercise,
+				#definedClasses : IdentityDictionary { },
+				#definedMethods : IdentityDictionary { },
+				#extensionMethods : IdentityDictionary { }
+			},
+			#packageTag : #Core,
+			#sharedPools : OrderedCollection [ ]
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.574641+00:00' ],
+		#trigger : OmReference [ '85' ],
+		#prior : OmReference [ '90' ],
+		#self : OmReference [ '91' ]
+	},
+	#content : EpClassAddition {
+		#class : RGClassDefinition {
+			#annotations : IdentityDictionary {
+				#superclassName : #Object,
+				#definitionSource : 'Object << #CarRental\r\tslots: { #cars };\r\ttag: \'Core\';\r\tpackage: \'LifewareExercise\'',
+				#traitCompositionSource : '{}'
+			},
+			#name : #CarRental,
+			#methods : IdentityDictionary { },
+			#protocols : Set [ ],
+			#instanceVariables : OrderedCollection [
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #CarRental
+					},
+					#name : #cars,
+					#parent : @8
+				}
+			],
+			#metaClass : RGMetaclassDefinition {
+				#annotations : IdentityDictionary {
+					#definitionSource : 'Object class << CarRental class\r\tslots: {}',
+					#traitCompositionSource : '{}'
+				},
+				#name : #'CarRental class',
+				#methods : IdentityDictionary { },
+				#protocols : Set [ ],
+				#instanceVariables : OrderedCollection [ ],
+				#baseClass : @8
+			},
+			#comment : RGCommentDefinition {
+				#annotations : IdentityDictionary {
+					#isMeta : false,
+					#className : #CarRental
+				},
+				#parent : @8,
+				#content : ''
+			},
+			#classVariables : OrderedCollection [ ],
+			#package : RGPackageDefinition {
+				#name : #LifewareExercise,
+				#definedClasses : IdentityDictionary { },
+				#definedMethods : IdentityDictionary { },
+				#extensionMethods : IdentityDictionary { }
+			},
+			#packageTag : #Core,
+			#sharedPools : OrderedCollection [ ]
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.599349+00:00' ],
+		#trigger : OmReference [ '85' ],
+		#prior : OmReference [ '91' ],
+		#self : OmReference [ '92' ]
+	},
+	#content : EpProtocolAddition {
+		#behavior : RGClassDefinition {
+			#annotations : IdentityDictionary {
+				#superclassName : #TestCase,
+				#definitionSource : 'TestCase << #CarRentalTest\r\tslots: {};\r\ttag: \'Tests\';\r\tpackage: \'LifewareExercise\'',
+				#traitCompositionSource : '{}'
+			},
+			#name : #CarRentalTest,
+			#methods : IdentityDictionary { },
+			#protocols : Set [ ],
+			#instanceVariables : OrderedCollection [ ],
+			#metaClass : RGMetaclassDefinition {
+				#annotations : IdentityDictionary {
+					#definitionSource : 'TestCase class << CarRentalTest class\r\tslots: {}',
+					#traitCompositionSource : '{}'
+				},
+				#name : #'CarRentalTest class',
+				#methods : IdentityDictionary { },
+				#protocols : Set [ ],
+				#instanceVariables : OrderedCollection [ ],
+				#baseClass : @8
+			},
+			#comment : RGCommentDefinition {
+				#annotations : IdentityDictionary {
+					#isMeta : false,
+					#className : #CarRentalTest
+				},
+				#parent : @8,
+				#content : ''
+			},
+			#classVariables : OrderedCollection [ ],
+			#package : RGPackageDefinition {
+				#name : #LifewareExercise,
+				#definedClasses : IdentityDictionary { },
+				#definedMethods : IdentityDictionary { },
+				#extensionMethods : IdentityDictionary { }
+			},
+			#packageTag : #Tests,
+			#sharedPools : OrderedCollection [ ]
+		},
+		#protocol : #'0 examples'
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.601823+00:00' ],
+		#trigger : OmReference [ '85' ],
+		#prior : OmReference [ '92' ],
+		#self : OmReference [ '93' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : false,
+				#className : #CarRentalTest
+			},
+			#name : #test0PandaPrice,
+			#protocol : #'0 examples',
+			#sourceCode : 'test0PandaPrice\r\t| panda |\r\tpanda := Car panda.\r\tself assert: panda price equals: 50',
+			#stamp : '',
+			#package : #LifewareExercise
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.604095+00:00' ],
+		#trigger : OmReference [ '85' ],
+		#prior : OmReference [ '93' ],
+		#self : OmReference [ '94' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : false,
+				#className : #CarRentalTest
+			},
+			#name : #test1RentPanda,
+			#protocol : #'0 examples',
+			#sourceCode : 'test1RentPanda\r\t| carRental myPanda |\r\tcarRental := CarRental new.\r\tmyPanda := Car panda.\r\tself assert: (carRental priceFor: myPanda days: 3) equals: 150',
+			#stamp : '',
+			#package : #LifewareExercise
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.604778+00:00' ],
+		#trigger : OmReference [ '85' ],
+		#prior : OmReference [ '94' ],
+		#self : OmReference [ '95' ]
+	},
+	#content : EpProtocolAddition {
+		#behavior : RGClassDefinition {
+			#annotations : IdentityDictionary {
+				#superclassName : #TestCase,
+				#definitionSource : 'TestCase << #CarRentalTest\r\tslots: {};\r\ttag: \'Tests\';\r\tpackage: \'LifewareExercise\'',
+				#traitCompositionSource : '{}'
+			},
+			#name : #CarRentalTest,
+			#methods : IdentityDictionary { },
+			#protocols : Set [ ],
+			#instanceVariables : OrderedCollection [ ],
+			#metaClass : RGMetaclassDefinition {
+				#annotations : IdentityDictionary {
+					#definitionSource : 'TestCase class << CarRentalTest class\r\tslots: {}',
+					#traitCompositionSource : '{}'
+				},
+				#name : #'CarRentalTest class',
+				#methods : IdentityDictionary { },
+				#protocols : Set [ ],
+				#instanceVariables : OrderedCollection [ ],
+				#baseClass : @8
+			},
+			#comment : RGCommentDefinition {
+				#annotations : IdentityDictionary {
+					#isMeta : false,
+					#className : #CarRentalTest
+				},
+				#parent : @8,
+				#content : ''
+			},
+			#classVariables : OrderedCollection [ ],
+			#package : RGPackageDefinition {
+				#name : #LifewareExercise,
+				#definedClasses : IdentityDictionary { },
+				#definedMethods : IdentityDictionary { },
+				#extensionMethods : IdentityDictionary { }
+			},
+			#packageTag : #Tests,
+			#sharedPools : OrderedCollection [ ]
+		},
+		#protocol : #'1 warming up exercise'
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.606016+00:00' ],
+		#trigger : OmReference [ '85' ],
+		#prior : OmReference [ '95' ],
+		#self : OmReference [ '96' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : false,
+				#className : #CarRentalTest
+			},
+			#name : #test3RentTesla,
+			#protocol : #'1 warming up exercise',
+			#sourceCode : 'test3RentTesla\r\t"to be completed"\r\r\tself assert: false "remove me"',
+			#stamp : '',
+			#package : #LifewareExercise
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.607335+00:00' ],
+		#trigger : OmReference [ '85' ],
+		#prior : OmReference [ '96' ],
+		#self : OmReference [ '97' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : false,
+				#className : #CarRentalTest
+			},
+			#name : #test4TeslaPrice,
+			#protocol : #'1 warming up exercise',
+			#sourceCode : 'test4TeslaPrice\r\t"to be completed"\r\r\tself assert: false "remove me"',
+			#stamp : '',
+			#package : #LifewareExercise
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.60798+00:00' ],
+		#trigger : OmReference [ '85' ],
+		#prior : OmReference [ '97' ],
+		#self : OmReference [ '98' ]
+	},
+	#content : EpProtocolAddition {
+		#behavior : RGClassDefinition {
+			#annotations : IdentityDictionary {
+				#superclassName : #TestCase,
+				#definitionSource : 'TestCase << #CarRentalTest\r\tslots: {};\r\ttag: \'Tests\';\r\tpackage: \'LifewareExercise\'',
+				#traitCompositionSource : '{}'
+			},
+			#name : #CarRentalTest,
+			#methods : IdentityDictionary { },
+			#protocols : Set [ ],
+			#instanceVariables : OrderedCollection [ ],
+			#metaClass : RGMetaclassDefinition {
+				#annotations : IdentityDictionary {
+					#definitionSource : 'TestCase class << CarRentalTest class\r\tslots: {}',
+					#traitCompositionSource : '{}'
+				},
+				#name : #'CarRentalTest class',
+				#methods : IdentityDictionary { },
+				#protocols : Set [ ],
+				#instanceVariables : OrderedCollection [ ],
+				#baseClass : @8
+			},
+			#comment : RGCommentDefinition {
+				#annotations : IdentityDictionary {
+					#isMeta : false,
+					#className : #CarRentalTest
+				},
+				#parent : @8,
+				#content : ''
+			},
+			#classVariables : OrderedCollection [ ],
+			#package : RGPackageDefinition {
+				#name : #LifewareExercise,
+				#definedClasses : IdentityDictionary { },
+				#definedMethods : IdentityDictionary { },
+				#extensionMethods : IdentityDictionary { }
+			},
+			#packageTag : #Tests,
+			#sharedPools : OrderedCollection [ ]
+		},
+		#protocol : #'1.1 examples'
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.609004+00:00' ],
+		#trigger : OmReference [ '85' ],
+		#prior : OmReference [ '98' ],
+		#self : OmReference [ '99' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : false,
+				#className : #CarRentalTest
+			},
+			#name : #test5BooleanCondition,
+			#protocol : #'1.1 examples',
+			#sourceCode : 'test5BooleanCondition\r\t| counter |\r\tcounter := OrderedCollection new.\r\t1 > 0\r\t\tifTrue: [ counter add: 1 ]\r\t\tifFalse: [ counter add: 2 ].\r\tself assert: counter first equals: 1',
+			#stamp : '',
+			#package : #LifewareExercise
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.609538+00:00' ],
+		#trigger : OmReference [ '85' ],
+		#prior : OmReference [ '99' ],
+		#self : OmReference [ '100' ]
+	},
+	#content : EpProtocolAddition {
+		#behavior : RGClassDefinition {
+			#annotations : IdentityDictionary {
+				#superclassName : #TestCase,
+				#definitionSource : 'TestCase << #CarRentalTest\r\tslots: {};\r\ttag: \'Tests\';\r\tpackage: \'LifewareExercise\'',
+				#traitCompositionSource : '{}'
+			},
+			#name : #CarRentalTest,
+			#methods : IdentityDictionary { },
+			#protocols : Set [ ],
+			#instanceVariables : OrderedCollection [ ],
+			#metaClass : RGMetaclassDefinition {
+				#annotations : IdentityDictionary {
+					#definitionSource : 'TestCase class << CarRentalTest class\r\tslots: {}',
+					#traitCompositionSource : '{}'
+				},
+				#name : #'CarRentalTest class',
+				#methods : IdentityDictionary { },
+				#protocols : Set [ ],
+				#instanceVariables : OrderedCollection [ ],
+				#baseClass : @8
+			},
+			#comment : RGCommentDefinition {
+				#annotations : IdentityDictionary {
+					#isMeta : false,
+					#className : #CarRentalTest
+				},
+				#parent : @8,
+				#content : ''
+			},
+			#classVariables : OrderedCollection [ ],
+			#package : RGPackageDefinition {
+				#name : #LifewareExercise,
+				#definedClasses : IdentityDictionary { },
+				#definedMethods : IdentityDictionary { },
+				#extensionMethods : IdentityDictionary { }
+			},
+			#packageTag : #Tests,
+			#sharedPools : OrderedCollection [ ]
+		},
+		#protocol : #'2 exercise'
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.61051+00:00' ],
+		#trigger : OmReference [ '85' ],
+		#prior : OmReference [ '100' ],
+		#self : OmReference [ '101' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : false,
+				#className : #CarRentalTest
+			},
+			#name : #test6DiscountedPrice,
+			#protocol : #'2 exercise',
+			#sourceCode : 'test6DiscountedPrice\r\t"Starting from the 4th day, the customer gets a rebate of 10% on the daily rate"\r\r\t"Extend the code to make this test green"\r\r\t| carRental myGolf |\r\tcarRental := CarRental new.\r\tmyGolf := Car golf.\r\tself assert: (carRental priceFor: myGolf days: 4) equals: 390',
+			#stamp : '',
+			#package : #LifewareExercise
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.610973+00:00' ],
+		#trigger : OmReference [ '85' ],
+		#prior : OmReference [ '101' ],
+		#self : OmReference [ '102' ]
+	},
+	#content : EpProtocolAddition {
+		#behavior : RGClassDefinition {
+			#annotations : IdentityDictionary {
+				#superclassName : #TestCase,
+				#definitionSource : 'TestCase << #CarRentalTest\r\tslots: {};\r\ttag: \'Tests\';\r\tpackage: \'LifewareExercise\'',
+				#traitCompositionSource : '{}'
+			},
+			#name : #CarRentalTest,
+			#methods : IdentityDictionary { },
+			#protocols : Set [ ],
+			#instanceVariables : OrderedCollection [ ],
+			#metaClass : RGMetaclassDefinition {
+				#annotations : IdentityDictionary {
+					#definitionSource : 'TestCase class << CarRentalTest class\r\tslots: {}',
+					#traitCompositionSource : '{}'
+				},
+				#name : #'CarRentalTest class',
+				#methods : IdentityDictionary { },
+				#protocols : Set [ ],
+				#instanceVariables : OrderedCollection [ ],
+				#baseClass : @8
+			},
+			#comment : RGCommentDefinition {
+				#annotations : IdentityDictionary {
+					#isMeta : false,
+					#className : #CarRentalTest
+				},
+				#parent : @8,
+				#content : ''
+			},
+			#classVariables : OrderedCollection [ ],
+			#package : RGPackageDefinition {
+				#name : #LifewareExercise,
+				#definedClasses : IdentityDictionary { },
+				#definedMethods : IdentityDictionary { },
+				#extensionMethods : IdentityDictionary { }
+			},
+			#packageTag : #Tests,
+			#sharedPools : OrderedCollection [ ]
+		},
+		#protocol : #'3 exercise'
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.612148+00:00' ],
+		#trigger : OmReference [ '85' ],
+		#prior : OmReference [ '102' ],
+		#self : OmReference [ '103' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : false,
+				#className : #CarRentalTest
+			},
+			#name : #test7FixedNumberOfCars,
+			#protocol : #'3 exercise',
+			#sourceCode : 'test7FixedNumberOfCars\r\t"Our car rental now has a fixed number of cars. Extend the code to make this test green: define the missing (red) methods in the class CarRental"\r\r\t| carRental |\r\tcarRental := CarRental new.\r\tcarRental\r\t\taddCar: Car panda;\r\t\taddCar: Car panda;\r\t\taddCar: Car tesla.\r\tself assert: carRental totalCars size equals: 3',
+			#stamp : '',
+			#package : #LifewareExercise
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.613611+00:00' ],
+		#trigger : OmReference [ '85' ],
+		#prior : OmReference [ '103' ],
+		#self : OmReference [ '104' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : false,
+				#className : #CarRentalTest
+			},
+			#name : #test8Renting,
+			#protocol : #'3 exercise',
+			#sourceCode : 'test8Renting\r\t"The same car cannot be rented twice. Extend the code to make this test green: define the missing (red) methods in the class CarRental"\r\r\t| carRental redPanda yellowPanda blackTesla |\r\tcarRental := CarRental new.\r\tredPanda := Car panda.\r\tyellowPanda := Car panda.\r\tblackTesla := Car tesla.\r\tcarRental\r\t\taddCar: redPanda;\r\t\taddCar: yellowPanda;\r\t\taddCar: blackTesla.\r\tself assert: carRental availableCars size equals: 3.\r\tcarRental rent: redPanda days: 5.\r\tself assert: carRental availableCars size equals: 2.\r\tself assert: carRental rentedCars size equals: 1',
+			#stamp : '',
+			#package : #LifewareExercise
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.614075+00:00' ],
+		#trigger : OmReference [ '85' ],
+		#prior : OmReference [ '104' ],
+		#self : OmReference [ '105' ]
+	},
+	#content : EpProtocolAddition {
+		#behavior : RGClassDefinition {
+			#annotations : IdentityDictionary {
+				#superclassName : #TestCase,
+				#definitionSource : 'TestCase << #CarRentalTest\r\tslots: {};\r\ttag: \'Tests\';\r\tpackage: \'LifewareExercise\'',
+				#traitCompositionSource : '{}'
+			},
+			#name : #CarRentalTest,
+			#methods : IdentityDictionary { },
+			#protocols : Set [ ],
+			#instanceVariables : OrderedCollection [ ],
+			#metaClass : RGMetaclassDefinition {
+				#annotations : IdentityDictionary {
+					#definitionSource : 'TestCase class << CarRentalTest class\r\tslots: {}',
+					#traitCompositionSource : '{}'
+				},
+				#name : #'CarRentalTest class',
+				#methods : IdentityDictionary { },
+				#protocols : Set [ ],
+				#instanceVariables : OrderedCollection [ ],
+				#baseClass : @8
+			},
+			#comment : RGCommentDefinition {
+				#annotations : IdentityDictionary {
+					#isMeta : false,
+					#className : #CarRentalTest
+				},
+				#parent : @8,
+				#content : ''
+			},
+			#classVariables : OrderedCollection [ ],
+			#package : RGPackageDefinition {
+				#name : #LifewareExercise,
+				#definedClasses : IdentityDictionary { },
+				#definedMethods : IdentityDictionary { },
+				#extensionMethods : IdentityDictionary { }
+			},
+			#packageTag : #Tests,
+			#sharedPools : OrderedCollection [ ]
+		},
+		#protocol : #'4 exercise'
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.615199+00:00' ],
+		#trigger : OmReference [ '85' ],
+		#prior : OmReference [ '105' ],
+		#self : OmReference [ '106' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : false,
+				#className : #CarRentalTest
+			},
+			#name : #test9RentingWithDates,
+			#protocol : #'4 exercise',
+			#sourceCode : 'test9RentingWithDates\r\t"Extend the code and write a test for the following scenario: Our CarRental has 3 cars: 2 tesla and 1 golf. Customer Bob calls our service asking for a golf for 5 days starting on the 1st of April. Unfortunately, the golf is already rented up to the 3rd of April. Our service tells Bob that we have two available teslas, and that they can provide an individual discount of 10 euros per day. \r\rOur rental system should offer the functionalities to sustain the above scenario. For example, it should know whether the panda is free in the requested period and so on...\r\rWrite test case(s) and some code to simulate this scenario."\r\r\tself error. "remove this"',
+			#stamp : '',
+			#package : #LifewareExercise
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.615829+00:00' ],
+		#trigger : OmReference [ '85' ],
+		#prior : OmReference [ '106' ],
+		#self : OmReference [ '107' ]
+	},
+	#content : EpProtocolAddition {
+		#behavior : RGMetaclassDefinition {
+			#annotations : IdentityDictionary {
+				#definitionSource : 'Object class << Car class\r\tslots: {}',
+				#traitCompositionSource : '{}'
+			},
+			#name : #'Car class',
+			#methods : IdentityDictionary { },
+			#protocols : Set [ ],
+			#instanceVariables : OrderedCollection [ ],
+			#baseClass : RGClassDefinition {
+				#annotations : IdentityDictionary {
+					#superclassName : #Object,
+					#definitionSource : 'Object << #Car\r\tslots: { #price };\r\ttag: \'Core\';\r\tpackage: \'LifewareExercise\'',
+					#traitCompositionSource : '{}'
+				},
+				#name : #Car,
+				#methods : IdentityDictionary { },
+				#protocols : Set [ ],
+				#instanceVariables : OrderedCollection [
+					RGInstanceVariableDefinition {
+						#annotations : IdentityDictionary {
+							#isMeta : false,
+							#className : #Car
+						},
+						#name : #price,
+						#parent : @13
+					}
+				],
+				#metaClass : @8,
+				#comment : RGCommentDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #Car
+					},
+					#parent : @13,
+					#content : ''
+				},
+				#classVariables : OrderedCollection [ ],
+				#package : RGPackageDefinition {
+					#name : #LifewareExercise,
+					#definedClasses : IdentityDictionary { },
+					#definedMethods : IdentityDictionary { },
+					#extensionMethods : IdentityDictionary { }
+				},
+				#packageTag : #Core,
+				#sharedPools : OrderedCollection [ ]
+			}
+		},
+		#protocol : #'instance creation'
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.617609+00:00' ],
+		#trigger : OmReference [ '85' ],
+		#prior : OmReference [ '107' ],
+		#self : OmReference [ '108' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : true,
+				#className : #'Car class'
+			},
+			#name : #golf,
+			#protocol : #'instance creation',
+			#sourceCode : 'golf\r\t^ self price: 100',
+			#stamp : '',
+			#package : #LifewareExercise
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.6197+00:00' ],
+		#trigger : OmReference [ '85' ],
+		#prior : OmReference [ '108' ],
+		#self : OmReference [ '109' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : true,
+				#className : #'Car class'
+			},
+			#name : #panda,
+			#protocol : #'instance creation',
+			#sourceCode : 'panda\r\t^ self price: 50',
+			#stamp : '',
+			#package : #LifewareExercise
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.621793+00:00' ],
+		#trigger : OmReference [ '85' ],
+		#prior : OmReference [ '109' ],
+		#self : OmReference [ '110' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : true,
+				#className : #'Car class'
+			},
+			#name : #'price:',
+			#protocol : #'instance creation',
+			#sourceCode : 'price: aPrice\r\t^ self new setPrice: aPrice',
+			#stamp : '',
+			#package : #LifewareExercise
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.635452+00:00' ],
+		#trigger : OmReference [ '85' ],
+		#prior : OmReference [ '110' ],
+		#self : OmReference [ '111' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : true,
+				#className : #'Car class'
+			},
+			#name : #tesla,
+			#protocol : #'instance creation',
+			#sourceCode : 'tesla\r\t^ self price: 400',
+			#stamp : '',
+			#package : #LifewareExercise
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.636162+00:00' ],
+		#trigger : OmReference [ '85' ],
+		#prior : OmReference [ '111' ],
+		#self : OmReference [ '112' ]
+	},
+	#content : EpProtocolAddition {
+		#behavior : RGClassDefinition {
+			#annotations : IdentityDictionary {
+				#superclassName : #Object,
+				#definitionSource : 'Object << #Car\r\tslots: { #price };\r\ttag: \'Core\';\r\tpackage: \'LifewareExercise\'',
+				#traitCompositionSource : '{}'
+			},
+			#name : #Car,
+			#methods : IdentityDictionary { },
+			#protocols : Set [ ],
+			#instanceVariables : OrderedCollection [
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #Car
+					},
+					#name : #price,
+					#parent : @8
+				}
+			],
+			#metaClass : RGMetaclassDefinition {
+				#annotations : IdentityDictionary {
+					#definitionSource : 'Object class << Car class\r\tslots: {}',
+					#traitCompositionSource : '{}'
+				},
+				#name : #'Car class',
+				#methods : IdentityDictionary { },
+				#protocols : Set [ ],
+				#instanceVariables : OrderedCollection [ ],
+				#baseClass : @8
+			},
+			#comment : RGCommentDefinition {
+				#annotations : IdentityDictionary {
+					#isMeta : false,
+					#className : #Car
+				},
+				#parent : @8,
+				#content : ''
+			},
+			#classVariables : OrderedCollection [ ],
+			#package : RGPackageDefinition {
+				#name : #LifewareExercise,
+				#definedClasses : IdentityDictionary { },
+				#definedMethods : IdentityDictionary { },
+				#extensionMethods : IdentityDictionary { }
+			},
+			#packageTag : #Core,
+			#sharedPools : OrderedCollection [ ]
+		},
+		#protocol : #accessing
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.637153+00:00' ],
+		#trigger : OmReference [ '85' ],
+		#prior : OmReference [ '112' ],
+		#self : OmReference [ '113' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : false,
+				#className : #Car
+			},
+			#name : #price,
+			#protocol : #accessing,
+			#sourceCode : 'price\r\t^ price',
+			#stamp : '',
+			#package : #LifewareExercise
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.638345+00:00' ],
+		#trigger : OmReference [ '85' ],
+		#prior : OmReference [ '113' ],
+		#self : OmReference [ '114' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : false,
+				#className : #Car
+			},
+			#name : #'price:',
+			#protocol : #accessing,
+			#sourceCode : 'price: aPrice\r\tprice := aPrice',
+			#stamp : '',
+			#package : #LifewareExercise
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.638873+00:00' ],
+		#trigger : OmReference [ '85' ],
+		#prior : OmReference [ '114' ],
+		#self : OmReference [ '115' ]
+	},
+	#content : EpProtocolAddition {
+		#behavior : RGClassDefinition {
+			#annotations : IdentityDictionary {
+				#superclassName : #Object,
+				#definitionSource : 'Object << #Car\r\tslots: { #price };\r\ttag: \'Core\';\r\tpackage: \'LifewareExercise\'',
+				#traitCompositionSource : '{}'
+			},
+			#name : #Car,
+			#methods : IdentityDictionary { },
+			#protocols : Set [ ],
+			#instanceVariables : OrderedCollection [
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #Car
+					},
+					#name : #price,
+					#parent : @8
+				}
+			],
+			#metaClass : RGMetaclassDefinition {
+				#annotations : IdentityDictionary {
+					#definitionSource : 'Object class << Car class\r\tslots: {}',
+					#traitCompositionSource : '{}'
+				},
+				#name : #'Car class',
+				#methods : IdentityDictionary { },
+				#protocols : Set [ ],
+				#instanceVariables : OrderedCollection [ ],
+				#baseClass : @8
+			},
+			#comment : RGCommentDefinition {
+				#annotations : IdentityDictionary {
+					#isMeta : false,
+					#className : #Car
+				},
+				#parent : @8,
+				#content : ''
+			},
+			#classVariables : OrderedCollection [ ],
+			#package : RGPackageDefinition {
+				#name : #LifewareExercise,
+				#definedClasses : IdentityDictionary { },
+				#definedMethods : IdentityDictionary { },
+				#extensionMethods : IdentityDictionary { }
+			},
+			#packageTag : #Core,
+			#sharedPools : OrderedCollection [ ]
+		},
+		#protocol : #private
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.639736+00:00' ],
+		#trigger : OmReference [ '85' ],
+		#prior : OmReference [ '115' ],
+		#self : OmReference [ '116' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : false,
+				#className : #Car
+			},
+			#name : #'setPrice:',
+			#protocol : #private,
+			#sourceCode : 'setPrice: aPrice\r\tprice := aPrice',
+			#stamp : '',
+			#package : #LifewareExercise
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.640203+00:00' ],
+		#trigger : OmReference [ '85' ],
+		#prior : OmReference [ '116' ],
+		#self : OmReference [ '117' ]
+	},
+	#content : EpProtocolAddition {
+		#behavior : RGClassDefinition {
+			#annotations : IdentityDictionary {
+				#superclassName : #Object,
+				#definitionSource : 'Object << #CarRental\r\tslots: { #cars };\r\ttag: \'Core\';\r\tpackage: \'LifewareExercise\'',
+				#traitCompositionSource : '{}'
+			},
+			#name : #CarRental,
+			#methods : IdentityDictionary { },
+			#protocols : Set [ ],
+			#instanceVariables : OrderedCollection [
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #CarRental
+					},
+					#name : #cars,
+					#parent : @8
+				}
+			],
+			#metaClass : RGMetaclassDefinition {
+				#annotations : IdentityDictionary {
+					#definitionSource : 'Object class << CarRental class\r\tslots: {}',
+					#traitCompositionSource : '{}'
+				},
+				#name : #'CarRental class',
+				#methods : IdentityDictionary { },
+				#protocols : Set [ ],
+				#instanceVariables : OrderedCollection [ ],
+				#baseClass : @8
+			},
+			#comment : RGCommentDefinition {
+				#annotations : IdentityDictionary {
+					#isMeta : false,
+					#className : #CarRental
+				},
+				#parent : @8,
+				#content : ''
+			},
+			#classVariables : OrderedCollection [ ],
+			#package : RGPackageDefinition {
+				#name : #LifewareExercise,
+				#definedClasses : IdentityDictionary { },
+				#definedMethods : IdentityDictionary { },
+				#extensionMethods : IdentityDictionary { }
+			},
+			#packageTag : #Core,
+			#sharedPools : OrderedCollection [ ]
+		},
+		#protocol : #initalization
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.641141+00:00' ],
+		#trigger : OmReference [ '85' ],
+		#prior : OmReference [ '117' ],
+		#self : OmReference [ '118' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : false,
+				#className : #CarRental
+			},
+			#name : #initialize,
+			#protocol : #initalization,
+			#sourceCode : 'initialize\r\tcars := OrderedCollection new',
+			#stamp : '',
+			#package : #LifewareExercise
+		}
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.641602+00:00' ],
+		#trigger : OmReference [ '85' ],
+		#prior : OmReference [ '118' ],
+		#self : OmReference [ '119' ]
+	},
+	#content : EpProtocolAddition {
+		#behavior : RGClassDefinition {
+			#annotations : IdentityDictionary {
+				#superclassName : #Object,
+				#definitionSource : 'Object << #CarRental\r\tslots: { #cars };\r\ttag: \'Core\';\r\tpackage: \'LifewareExercise\'',
+				#traitCompositionSource : '{}'
+			},
+			#name : #CarRental,
+			#methods : IdentityDictionary { },
+			#protocols : Set [ ],
+			#instanceVariables : OrderedCollection [
+				RGInstanceVariableDefinition {
+					#annotations : IdentityDictionary {
+						#isMeta : false,
+						#className : #CarRental
+					},
+					#name : #cars,
+					#parent : @8
+				}
+			],
+			#metaClass : RGMetaclassDefinition {
+				#annotations : IdentityDictionary {
+					#definitionSource : 'Object class << CarRental class\r\tslots: {}',
+					#traitCompositionSource : '{}'
+				},
+				#name : #'CarRental class',
+				#methods : IdentityDictionary { },
+				#protocols : Set [ ],
+				#instanceVariables : OrderedCollection [ ],
+				#baseClass : @8
+			},
+			#comment : RGCommentDefinition {
+				#annotations : IdentityDictionary {
+					#isMeta : false,
+					#className : #CarRental
+				},
+				#parent : @8,
+				#content : ''
+			},
+			#classVariables : OrderedCollection [ ],
+			#package : RGPackageDefinition {
+				#name : #LifewareExercise,
+				#definedClasses : IdentityDictionary { },
+				#definedMethods : IdentityDictionary { },
+				#extensionMethods : IdentityDictionary { }
+			},
+			#packageTag : #Core,
+			#sharedPools : OrderedCollection [ ]
+		},
+		#protocol : #action
+	}
+}OmEntry {
+	#tags : {
+		#time : DateAndTime [ '2026-09-24T16:50:58.642451+00:00' ],
+		#trigger : OmReference [ '85' ],
+		#prior : OmReference [ '119' ],
+		#self : OmReference [ '120' ]
+	},
+	#content : EpMethodAddition {
+		#method : RGMethodDefinition {
+			#annotations : IdentityDictionary {
+				#isMeta : false,
+				#className : #CarRental
+			},
+			#name : #'priceFor:days:',
+			#protocol : #action,
+			#sourceCode : 'priceFor: aCar days: anInteger\r\t| price |\r\tprice := aCar price * anInteger.\r\t^ price',
+			#stamp : '',
+			#package : #LifewareExercise
+		}
+	}
+}
